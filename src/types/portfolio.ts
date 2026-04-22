@@ -2,6 +2,20 @@
 // Single source of truth for the shape of all portfolio data.
 // Every component imports from here — no ad-hoc typing allowed.
 
+// ─── Variant System ──────────────────────────────────────────────────────────
+// Change the variant key in siteData.ts → layout to switch section designs.
+export type SectionVariant = "v1" | "v2" | "v3" | "v4" | "v5" | "v6";
+
+export interface LayoutConfig {
+  hero:       SectionVariant;
+  about:      SectionVariant;
+  experience: SectionVariant;
+  education:  SectionVariant;
+  skills:     SectionVariant;
+  contact:    SectionVariant;
+  resume:     SectionVariant;
+}
+
 export interface SocialLink {
   platform: "github" | "linkedin" | "instagram" | "twitter" | "email" | "website";
   label: string;
@@ -105,4 +119,8 @@ export interface SiteData {
   socials: SocialLink[];
   footer: FooterData;
   resume: ResumeData;
+  /** Controls which design variant renders for each section.
+   *  Change any value to "v1" | "v2" | "v3" to switch designs.
+   */
+  layout: LayoutConfig;
 }

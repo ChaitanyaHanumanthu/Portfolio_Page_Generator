@@ -305,6 +305,19 @@ const siteData: SiteData = {
       },
     ],
   },
+
+  // ─── LAYOUT VARIANTS ──────────────────────────────────────────────────────────────
+  // ✨ Change any value to "v1" through "v6" to instantly swap section designs.
+  // This is the ONLY place you ever need to touch to change layouts.
+  layout: {
+    hero:       "v1",
+    about:      "v6",
+    experience: "v6", //v2 needs to change
+    education:  "v6",
+    skills:     "v6",
+    contact:    "v6", //v2 needs to change
+    resume:     "v6",
+  },
 };
 
 export default siteData;

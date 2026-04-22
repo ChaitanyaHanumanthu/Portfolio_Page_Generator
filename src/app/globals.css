@@ -1,16 +1,44 @@
 @import "tailwindcss";
 
 /* ═══════════════════════════════════════════════════════════════════════════
-   THEME — Change just these 4 hex codes to completely retheme the entire site
+   THEMES (Uncomment one block at a time to change the entire site's look)
    ═══════════════════════════════════════════════════════════════════════════ */
+
+/* 1. DEFAULT: Violet & Electric Cyan (Current) */
 :root {
-  /* Primary accent — vibrant indigo-violet */
   --brand-primary: #6c63ff;
-  /* Secondary accent — electric cyan */
   --brand-secondary: #22d3ee;
-  /* Backgrounds */
   --bg-base: #0d0d14;
   --bg-surface: #13131f;
+
+/* 2. CYBERPUNK: Neon Pink & Bright Cyan */
+/* :root {
+  --brand-primary: #ff007f;
+  --brand-secondary: #00f0ff;
+  --bg-base: #0f0518;
+  --bg-surface: #160a22; */
+
+/* 3. THE MATRIX: Lime Green & Emerald */
+/* :root {
+  --brand-primary: #00ff41;
+  --brand-secondary: #008f11;
+  --bg-base: #020a02;
+  --bg-surface: #041404; */
+
+/* 4. DEEP SPACE: Deep Sapphire & Electric Violet */
+/* :root {
+  --brand-primary: #8a2be2;
+  --brand-secondary: #4169e1;
+  --bg-base: #070716;
+  --bg-surface: #0a0b22; */
+
+/* 5. SOLAR FLARE: Neon Orange & Crimson */
+/* :root {
+  --brand-primary: #ff4500;
+  --brand-secondary: #ff8c00;
+  --bg-base: #140700;
+  --bg-surface: #210d00; */
+
   /* ── Derived tokens (do not change unless you know what you're doing) ── */
   --bg-card: #1a1a2e;
   --bg-card-hover: #1f1f35;
