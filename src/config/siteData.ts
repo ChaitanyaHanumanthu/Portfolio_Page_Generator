@@ -13,22 +13,24 @@ const siteData: SiteData = {
   nav: [
     { label: "Home", href: "#hero" },
     { label: "About", href: "#about" },
-    { label: "Experience", href: "#experience" },
-    { label: "Education", href: "#education" },
     { label: "Skills", href: "#skills" },
-    { label: "Contact", href: "#contact" },
+    { label: "Experience", href: "#experience" },
+    { label: "Projects", href: "#projects" },
+    { label: "Certifications", href: "#certifications" },
+    { label: "Education", href: "#education" },
     { label: "Resume", href: "/resume" },
+    { label: "Contact", href: "#contact" },
   ],
 
   // ─── HERO ───────────────────────────────────────────────────────────────
   hero: {
     greeting: "Hello, I'm",
-    name: "Chaitanya",
+    name: "Alex",
     roles: [
-      "Full Stack Web Developer",
-      "React Specialist",
-      "Next.js Enthusiast",
-      "UI/UX Thinker",
+      "Full Stack Engineer",
+      "MERN Specialist",
+      "AI/LLM Integrator",
+      "Systems Architect",
     ],
     tagline:
       "I build performant, pixel-perfect web experiences that live at the intersection of design and engineering.",
@@ -39,17 +41,17 @@ const siteData: SiteData = {
   about: {
     title: "About Me",
     paragraphs: [
-      "I'm a Full Stack Web Developer who loves turning complex problems into elegant, intuitive interfaces. With a strong foundation in both front-end and back-end technologies, I enjoy building products that users love — from the database all the way to the pixel.",
-      "When I'm not coding, you'll find me exploring new frameworks, contributing to open-source projects, or sketching UI ideas on a whiteboard. I believe great software is built at the intersection of empathy, craft, and relentless curiosity.",
-      "I'm currently exploring the latest in React Server Components, edge computing, and AI-assisted development tools. Always learning, always shipping.",
+      "I'm a Full Stack Engineer with 4+ years of professional experience specializing in the MERN stack and AI integrations. I bridge the gap between traditional robust web architecture and next-generation LLM capabilities.",
+      "My core philosophy revolves around shipping impact rather than just code. I've successfully led multiple high-stakes deployments, optimized legacy infrastructures, and integrated cutting-edge RAG pipelines to solve real business bottlenecks.",
+      "Beyond daily engineering, I'm deeply invested in exploring the rapidly evolving AI landscape—specifically focusing on vector databases, contextual retrieval, and pushing the boundaries of what's possible in the browser context.",
     ],
     highlightWords: [
-      "Full Stack Web Developer",
-      "elegant",
-      "intuitive",
-      "empathy",
-      "craft",
-      "curiosity",
+      "4+ years",
+      "MERN stack",
+      "AI integrations",
+      "LLM capabilities",
+      "RAG pipelines",
+      "impact",
     ],
     avatarImage: "/images/avatar.png",
   },
@@ -85,67 +87,35 @@ const siteData: SiteData = {
   experience: [
     {
       id: "exp-1",
-      company: "Vercel",
-      role: "Software Engineer — Frontend",
-      startDate: "Jun 2023",
+      company: "Veltris",
+      role: "Software Engineer",
+      startDate: "Jun 2022",
       endDate: "Present",
-      location: "Remote",
+      location: "Hybrid",
       description:
-        "Building the future of the web with the Next.js core team. Focused on developer experience, performance, and design systems.",
+        "Leading full-stack development initiatives with a strong focus on AI integration, process automation, and robust scalable architectures.",
       highlights: [
-        "Shipped critical improvements to the Next.js App Router, reducing cold-start times by 35%.",
-        "Designed and implemented an internal design system adopted by 8 product teams.",
-        "Authored RFCs for streaming metadata and partial pre-rendering.",
+        "Reduced project tracking overhead by 40% using Project Pulse, a custom internal management suite.",
+        "Integrated Gemini and RAG architectures to automate contextual data retrieval for enterprise clients.",
+        "Optimized core database querying, cutting down P99 API latency across critical endpoints by 35%.",
       ],
-      technologies: ["Next.js", "React", "TypeScript", "Vercel Edge", "Figma"],
+      technologies: ["React", "Node.js", "TypeScript", "MongoDB", "Gemini AI"],
     },
     {
       id: "exp-2",
-      company: "Razorpay",
-      role: "Full Stack Developer Intern",
-      startDate: "Jan 2023",
-      endDate: "May 2023",
+      company: "Hewlett Packard Enterprise (HPE)",
+      role: "Full Stack Engineer",
+      startDate: "Jan 2020",
+      endDate: "May 2022",
       location: "Bangalore, India",
       description:
-        "Worked on Razorpay's merchant dashboard, handling high-throughput payment data visualization and real-time notifications.",
+        "Contributed to enterprise-scale networking monitoring tools, managing huge datasets and complex state architectures.",
       highlights: [
-        "Built a real-time transaction monitoring dashboard serving 500k+ merchants.",
-        "Reduced API response time by 40% through query optimization and caching.",
-        "Implemented A/B testing framework that increased checkout conversion by 12%.",
+        "Re-architected the main telemetry dashboard, handling 1M+ active data points smoothly without freezing.",
+        "Built microservices in Node.js to parallelize data processing and aggregation tasks.",
+        "Collaborated tightly with QA to achieve 95% test coverage using Jest and Cypress.",
       ],
-      technologies: ["React", "Node.js", "PostgreSQL", "Redis", "Docker"],
-    },
-    {
-      id: "exp-3",
-      company: "Google Summer of Code",
-      role: "Open Source Contributor",
-      startDate: "May 2022",
-      endDate: "Aug 2022",
-      location: "Remote",
-      description:
-        "Contributed to a major open-source organization, building accessibility tooling for React component libraries.",
-      highlights: [
-        "Developed an automated accessibility audit tool for React component libraries.",
-        "Contributions merged into core — impacting 10k+ downstream projects.",
-        "Published technical blog posts with 15k+ views across the community.",
-      ],
-      technologies: ["React", "TypeScript", "Jest", "Axe-core", "GitHub Actions"],
-    },
-    {
-      id: "exp-4",
-      company: "Freelance",
-      role: "Frontend Developer",
-      startDate: "Aug 2021",
-      endDate: "May 2022",
-      location: "Remote",
-      description:
-        "Partnered with design agencies and early-stage startups to build high-performance marketing websites and MVPs.",
-      highlights: [
-        "Built 10+ responsive websites using Next.js, Framer Motion, and Tailwind CSS.",
-        "Integrated headless CMS solutions (Sanity, Contentful) for client content management.",
-        "Achieved 95+ Lighthouse performance scores across all delivered projects.",
-      ],
-      technologies: ["Next.js", "Tailwind CSS", "Framer Motion", "Sanity"],
+      technologies: ["React", "Node.js", "PostgreSQL", "Docker", "Jest"],
     },
   ],
 
@@ -153,61 +123,102 @@ const siteData: SiteData = {
   skills: [
     {
       id: "sk-1",
-      category: "Frontend",
+      category: "Core (React/Node)",
       icon: "monitor",
       skills: [
         "React",
         "Next.js",
         "TypeScript",
         "Tailwind CSS",
-        "HTML5",
-        "CSS3",
-        "Framer Motion",
-        "GSAP",
+        "Node.js",
+        "Express",
+        "MongoDB",
+        "PostgreSQL",
       ],
     },
     {
       id: "sk-2",
-      category: "Backend",
-      icon: "server",
+      category: "AI/LLM",
+      icon: "cpu",
       skills: [
-        "Node.js",
-        "Express",
-        "Python",
-        "Django",
-        "REST APIs",
-        "GraphQL",
-        "WebSockets",
+        "Gemini API",
+        "OpenAI",
+        "RAG Architectures",
+        "LangChain",
+        "Vector Databases",
+        "Prompt Engineering",
       ],
     },
     {
       id: "sk-3",
-      category: "Database",
-      icon: "database",
+      category: "Cloud/DevOps",
+      icon: "cloud",
       skills: [
-        "PostgreSQL",
-        "MongoDB",
-        "Redis",
-        "Prisma",
-        "Drizzle ORM",
-        "Supabase",
+        "AWS",
+        "Vercel",
+        "Docker",
+        "CI/CD Pipelines",
+        "Git/GitHub Actions",
+        "Linux",
       ],
+    },
+  ],
+
+  // ─── PROJECTS ─────────────────────────────────────────────────────────────
+  projects: [
+    {
+      id: "p1",
+      title: "OmniSearch AI (RAG)",
+      description: "An enterprise document retrieval system powered by Retrieval-Augmented Generation. Users can semantic-search through 10,000+ internal PDFs using natural language and get cited answers instantly.",
+      image: "", 
+      technologies: ["Next.js", "Gemini", "Pinecone", "LangChain"],
+      link: "https://example.com/omnisearch",
+      github: "https://github.com/example/omnisearch",
+      year: "2025"
     },
     {
-      id: "sk-4",
-      category: "DevOps & Tools",
-      icon: "wrench",
-      skills: [
-        "Git",
-        "Docker",
-        "CI/CD",
-        "Vercel",
-        "AWS",
-        "Linux",
-        "Figma",
-        "VS Code",
-      ],
+      id: "p2",
+      title: "Project Pulse",
+      description: "A comprehensive project management and resource tracking suite built specifically to reduce managerial overhead. Features real-time sync, velocity tracking, and automated AI summary reports.",
+      image: "",
+      technologies: ["React", "Node.js", "Express", "MongoDB"],
+      github: "https://github.com/example/project-pulse",
+      year: "2024"
     },
+    {
+      id: "p3",
+      title: "CodeScribe Agent",
+      description: "An autonomous developer tool that analyzes GitHub repositories and automatically generates high-quality technical documentation and architecture diagrams using LLMs.",
+      image: "",
+      technologies: ["Python", "OpenAI", "React", "Docker"],
+      link: "https://example.com/codescribe",
+      year: "2024"
+    }
+  ],
+
+  // ─── CERTIFICATIONS ─────────────────────────────────────────────────────────
+  certifications: [
+    {
+      id: "c1",
+      name: "AWS Certified Solutions Architect – Professional",
+      issuer: "Amazon Web Services",
+      date: "2025",
+      skills: ["Cloud Architecture", "System Design", "AWS", "Security"]
+    },
+    {
+      id: "c2",
+      name: "Certified Kubernetes Administrator (CKA)",
+      issuer: "Cloud Native Computing Foundation",
+      date: "2024",
+      skills: ["Kubernetes", "Docker", "DevOps", "Networking"]
+    },
+    {
+      id: "c3",
+      name: "Google Cloud Professional Data Engineer",
+      issuer: "Google Cloud",
+      date: "2024",
+      skills: ["BigQuery", "Data Pipelines", "Machine Learning"]
+    }
   ],
 
   // ─── CONTACT ────────────────────────────────────────────────────────────
@@ -312,11 +323,13 @@ const siteData: SiteData = {
   layout: {
     hero:       "v1",
     about:      "v6",
-    experience: "v6", //v2 needs to change
+    experience: "v6", 
     education:  "v6",
-    skills:     "v6",
-    contact:    "v6", //v2 needs to change
+    skills:     "v6",  //v6 needs to change completely
+    contact:    "v6", 
     resume:     "v6",
+    projects:   "v6",
+    certifications: "v5",
   },
 };
 

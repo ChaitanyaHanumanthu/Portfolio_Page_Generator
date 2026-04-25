@@ -1,10 +1,23 @@
 "use client";
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import siteData from "@/config/siteData";
 
 export default function ExperienceV6() {
   const { experience } = siteData;
   const [activeNode, setActiveNode] = useState(experience[0].id);
+  const [stars, setStars] = useState<any[]>([]);
+
+  useEffect(() => {
+    const generatedStars = [...Array(50)].map(() => ({
+      width: Math.random() * 3,
+      height: Math.random() * 3,
+      left: `${Math.random() * 100}%`,
+      top: `${Math.random() * 100}%`,
+      opacity: Math.random() * 0.5 + 0.1,
+      duration: Math.random() * 5 + 3
+    }));
+    setStars(generatedStars);
+  }, []);
 
   const activeExp = experience.find(e => e.id === activeNode) || experience[0];
 
@@ -13,14 +26,14 @@ export default function ExperienceV6() {
       
       {/* Background Starfield */}
       <div className="absolute inset-0 pointer-events-none opacity-40">
-        {[...Array(50)].map((_, i) => (
+        {stars.map((star, i) => (
           <div key={i} className="absolute rounded-full bg-white" style={{ 
-            width: Math.random() * 3, 
-            height: Math.random() * 3, 
-            left: `${Math.random() * 100}%`, 
-            top: `${Math.random() * 100}%`,
-            opacity: Math.random() * 0.5 + 0.1,
-            animation: `ping ${Math.random() * 5 + 3}s infinite`
+            width: star.width, 
+            height: star.height, 
+            left: star.left, 
+            top: star.top,
+            opacity: star.opacity,
+            animation: `ping ${star.duration}s infinite`
           }} />
         ))}
       </div>

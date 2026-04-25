@@ -5,6 +5,8 @@ import AboutSection from "@/components/sections/AboutSection";
 import EducationSection from "@/components/sections/EducationSection";
 import ExperienceSection from "@/components/sections/ExperienceSection";
 import SkillsSection from "@/components/sections/SkillsSection";
+import ProjectsSection from "@/components/sections/ProjectsSection";
+import CertificationsSection from "@/components/sections/CertificationsSection";
 import ContactSection from "@/components/sections/ContactSection";
 import ChatbotWidget from "@/components/ChatbotWidget";
 
@@ -16,9 +18,11 @@ export default function HomePage() {
       <main>
         <HeroSection />
         <AboutSection />
-        <ExperienceSection />
-        <EducationSection />
         <SkillsSection />
+        <ExperienceSection />
+        <ProjectsSection />
+        <CertificationsSection />
+        <EducationSection />
         <ContactSection />
       </main>
 

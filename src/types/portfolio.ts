@@ -14,6 +14,8 @@ export interface LayoutConfig {
   skills:     SectionVariant;
   contact:    SectionVariant;
   resume:     SectionVariant;
+  projects:   SectionVariant;
+  certifications: SectionVariant;
 }
 
 export interface SocialLink {
@@ -74,6 +76,27 @@ export interface SkillCategory {
   skills: string[];
 }
 
+export interface ProjectEntry {
+  id: string;
+  title: string;
+  description: string;
+  image: string;
+  technologies: string[];
+  link?: string;
+  github?: string;
+  year: string;
+}
+
+export interface CertificationFullEntry {
+  id: string;
+  name: string;
+  issuer: string;
+  date: string;
+  url?: string;
+  image?: string;
+  skills?: string[];
+}
+
 export interface ContactInfo {
   email: string;
   phone?: string;
@@ -114,6 +137,8 @@ export interface SiteData {
   education: EducationEntry[];
   experience: ExperienceEntry[];
   skills: SkillCategory[];
+  projects: ProjectEntry[];
+  certifications: CertificationFullEntry[];
   contact: ContactInfo;
   contactForm: ContactFormField[];
   socials: SocialLink[];

@@ -1,0 +1,2873 @@
+
+> temp-init@0.1.0 dev
+> next dev -p 3001
+
+▲ Next.js 16.2.4 (Turbopack)
+- Local:         http://localhost:3001
+- Network:       http://10.33.152.146:3001
+✓ Ready in 278ms
+
+ GET /webui/tenants/reports/contact-details 404 in 179ms (next.js: 108ms, application-code: 71ms)
+[browser] A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <HotReload globalError={[...]} webSocket={WebSocket} staticIndicatorState={{pathname:null, ...}}>
+      <AppDevOverlayErrorBoundary globalError={[...]}>
+        <ReplaySsrOnlyErrors>
+        <DevRootHTTPAccessFallbackBoundary>
+          <HTTPAccessFallbackBoundary notFound={<NotAllowedRootHTTPFallbackError>}>
+            <HTTPAccessFallbackErrorBoundary pathname="/webui/ten..." notFound={<NotAllowedRootHTTPFallbackError>} ...>
+              <RedirectBoundary>
+                <RedirectErrorBoundary router={{...}}>
+                  <Head>
+                  <__next_root_layout_boundary__>
+                    <SegmentViewNode type="layout" pagePath="layout.tsx">
+                      <SegmentTrieNode>
+                      <link>
+                      <script>
+                      <script>
+                      <RootLayout>
+                        <html
+                          lang="en"
+                          className="inter_c15e96cb-module__0bjUvq__variable scroll-smooth"
+-                         data-kantu="1"
+                        >
+                  ...
+ 
+    at <unknown> (file:///Users/chaitanya/Desktop/Work/Portfolio site template/.next/dev/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:3439:25)
+    at runWithFiberInDEV (file:///Users/chaitanya/Desktop/Work/Portfolio site template/.next/dev/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:965:74)
+    at emitPendingHydrationWarnings (file:///Users/chaitanya/Desktop/Work/Portfolio site template/.next/dev/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:3438:13)
+    at completeWork (file:///Users/chaitanya/Desktop/Work/Portfolio site template/.next/dev/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:6885:102)
+    at runWithFiberInDEV (file:///Users/chaitanya/Desktop/Work/Portfolio site template/.next/dev/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:965:131)
+    at completeUnitOfWork (file:///Users/chaitanya/Desktop/Work/Portfolio site template/.next/dev/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:9622:23)
+    at performUnitOfWork (file:///Users/chaitanya/Desktop/Work/Portfolio site template/.next/dev/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:9557:28)
+    at workLoopConcurrentByScheduler (file:///Users/chaitanya/Desktop/Work/Portfolio site template/.next/dev/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:9551:58)
+    at renderRootConcurrent (file:///Users/chaitanya/Desktop/Work/Portfolio site template/.next/dev/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:9534:71)
+    at performWorkOnRoot (file:///Users/chaitanya/Desktop/Work/Portfolio site template/.next/dev/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:9061:150)
+    at performWorkOnRootViaSchedulerTask (file:///Users/chaitanya/Desktop/Work/Portfolio site template/.next/dev/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:10255:9)
+    at MessagePort.performWorkUntilDeadline (file:///Users/chaitanya/Desktop/Work/Portfolio site template/.next/dev/static/chunks/node_modules_next_dist_compiled_0rpq4pf._.js:2647:64) (file:///Users/chaitanya/Desktop/Work/Portfolio site template/.next/dev/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:3439:25)
+ GET / 200 in 320ms (next.js: 45ms, application-code: 275ms)
+[browser] A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <HotReload globalError={[...]} webSocket={WebSocket} staticIndicatorState={{pathname:null, ...}}>
+      <AppDevOverlayErrorBoundary globalError={[...]}>
+        <ReplaySsrOnlyErrors>
+        <DevRootHTTPAccessFallbackBoundary>
+          <HTTPAccessFallbackBoundary notFound={<NotAllowedRootHTTPFallbackError>}>
+            <HTTPAccessFallbackErrorBoundary pathname="/" notFound={<NotAllowedRootHTTPFallbackError>} ...>
+              <RedirectBoundary>
+                <RedirectErrorBoundary router={{...}}>
+                  <Head>
+                  <__next_root_layout_boundary__>
+                    <SegmentViewNode type="layout" pagePath="layout.tsx">
+                      <SegmentTrieNode>
+                      <link>
+                      <script>
+                      <script>
+                      <RootLayout>
+                        <html
+                          lang="en"
+                          className="inter_c15e96cb-module__0bjUvq__variable scroll-smooth"
+-                         data-kantu="1"
+                        >
+                          ...
+                            <ExperienceSection>
+                              <ExperienceV6>
+                                <section id="experience" className="section-pa..." style={{...}}>
+                                  <div className="absolute i...">
+                                    <div
+                                      className="absolute rounded-full bg-white"
+                                      style={{
++                                       width: 2.8420783282181734
+-                                       width: "1.6662px"
++                                       height: 2.7385136738753397
+-                                       height: "0.741843px"
++                                       left: "66.54633523098803%"
+-                                       left: "22.2135%"
++                                       top: "18.028264564906827%"
+-                                       top: "6.99927%"
++                                       opacity: 0.5362726890501219
+-                                       opacity: "0.350686"
++                                       animation: "ping 3.662195419573494s infinite"
+-                                       animation-duration: "3.95524s"
+-                                       animation-timing-function: "ease"
+-                                       animation-delay: "0s"
+-                                       animation-iteration-count: "infinite"
+-                                       animation-direction: "normal"
+-                                       animation-fill-mode: "none"
+-                                       animation-play-state: "running"
+-                                       animation-name: "ping"
+-                                       animation-timeline: "auto"
+-                                       animation-range-start: "normal"
+-                                       animation-range-end: "normal"
+                                      }}
+                                    >
+                                    <div
+                                      className="absolute rounded-full bg-white"
+                                      style={{
++                                       width: 2.4498881196739215
+-                                       width: "0.814026px"
++                                       height: 0.15386881769224847
+-                                       height: "2.34538px"
++                                       left: "88.38313396844711%"
+-                                       left: "1.78456%"
++                                       top: "39.15887702561842%"
+-                                       top: "68.755%"
++                                       opacity: 0.5427653771822183
+-                                       opacity: "0.353218"
++                                       animation: "ping 3.5876324322612807s infinite"
+-                                       animation-duration: "4.04041s"
+-                                       animation-timing-function: "ease"
+-                                       animation-delay: "0s"
+-                                       animation-iteration-count: "infinite"
+-                                       animation-direction: "normal"
+-                                       animation-fill-mode: "none"
+-                                       animation-play-state: "running"
+-                                       animation-name: "ping"
+-                                       animation-timeline: "auto"
+-                                       animation-range-start: "normal"
+-                                       animation-range-end: "normal"
+                                      }}
+                                    >
+                                    <div
+                                      className="absolute rounded-full bg-white"
+                                      style={{
++                                       width: 0.6128357717411687
+-                                       width: "2.86389px"
++                                       height: 2.0842521396579845
+-                                       height: "1.82647px"
++                                       left: "40.97438243508069%"
+-                                       left: "45.0718%"
++                                       top: "6.993705223124724%"
+-                                       top: "70.2235%"
++                                       opacity: 0.13577384511162519
+-                                       opacity: "0.401065"
++                                       animation: "ping 5.541277785626181s infinite"
+-                                       animation-duration: "6.46931s"
+-                                       animation-timing-function: "ease"
+-                                       animation-delay: "0s"
+-                                       animation-iteration-count: "infinite"
+-                                       animation-direction: "normal"
+-                                       animation-fill-mode: "none"
+-                                       animation-play-state: "running"
+-                                       animation-name: "ping"
+-                                       animation-timeline: "auto"
+-                                       animation-range-start: "normal"
+-                                       animation-range-end: "normal"
+                                      }}
+                                    >
+                                    <div
+                                      className="absolute rounded-full bg-white"
+                                      style={{
++                                       width: 1.3968358160426542
+-                                       width: "1.08073px"
++                                       height: 2.4001390113858854
+-                                       height: "1.26339px"
++                                       left: "3.729995529450114%"
+-                                       left: "98.0346%"
++                                       top: "98.53474196920915%"
+-                                       top: "44.2888%"
++                                       opacity: 0.5804625523283425
+-                                       opacity: "0.382309"
++                                       animation: "ping 4.196668000143408s infinite"
+-                                       animation-duration: "4.83827s"
+-                                       animation-timing-function: "ease"
+-                                       animation-delay: "0s"
+-                                       animation-iteration-count: "infinite"
+-                                       animation-direction: "normal"
+-                                       animation-fill-mode: "none"
+-                                       animation-play-state: "running"
+-                                       animation-name: "ping"
+-                                       animation-timeline: "auto"
+-                                       animation-range-start: "normal"
+-                                       animation-range-end: "normal"
+                                      }}
+                                    >
+                                    <div
+                                      className="absolute rounded-full bg-white"
+                                      style={{
++                                       width: 1.5500189973944247
+-                                       width: "0.143738px"
++                                       height: 1.2312665820699178
+-                                       height: "2.30719px"
++                                       left: "97.19725940793069%"
+-                                       left: "14.2438%"
++                                       top: "23.651305459033743%"
+-                                       top: "63.6466%"
++                                       opacity: 0.5651988936841733
+-                                       opacity: "0.380745"
++                                       animation: "ping 3.840857928678723s infinite"
+-                                       animation-duration: "6.10851s"
+-                                       animation-timing-function: "ease"
+-                                       animation-delay: "0s"
+-                                       animation-iteration-count: "infinite"
+-                                       animation-direction: "normal"
+-                                       animation-fill-mode: "none"
+-                                       animation-play-state: "running"
+-                                       animation-name: "ping"
+-                                       animation-timeline: "auto"
+-                                       animation-range-start: "normal"
+-                                       animation-range-end: "normal"
+                                      }}
+                                    >
+                                    <div
+                                      className="absolute rounded-full bg-white"
+                                      style={{
++                                       width: 1.046072283176852
+-                                       width: "1.59361px"
++                                       height: 0.13808292024431168
+-                                       height: "1.09618px"
++                                       left: "11.809335827845057%"
+-                                       left: "97.9613%"
++                                       top: "7.89294237150081%"
+-                                       top: "35.0947%"
++                                       opacity: 0.26783384232018503
+-                                       opacity: "0.463377"
++                                       animation: "ping 3.0723175748552283s infinite"
+-                                       animation-duration: "4.19208s"
+-                                       animation-timing-function: "ease"
+-                                       animation-delay: "0s"
+-                                       animation-iteration-count: "infinite"
+-                                       animation-direction: "normal"
+-                                       animation-fill-mode: "none"
+-                                       animation-play-state: "running"
+-                                       animation-name: "ping"
+-                                       animation-timeline: "auto"
+-                                       animation-range-start: "normal"
+-                                       animation-range-end: "normal"
+                                      }}
+                                    >
+                                    <div
+                                      className="absolute rounded-full bg-white"
+                                      style={{
++                                       width: 1.08423768973244
+-                                       width: "2.52097px"
++                                       height: 2.9275523149249847
+-                                       height: "1.50869px"
++                                       left: "66.67802246944966%"
+-                                       left: "48.9163%"
++                                       top: "15.685052111392285%"
+-                                       top: "15.3459%"
++                                       opacity: 0.41592618964125727
+-                                       opacity: "0.330211"
++                                       animation: "ping 7.71484633207108s infinite"
+-                                       animation-duration: "6.07131s"
+-                                       animation-timing-function: "ease"
+-                                       animation-delay: "0s"
+-                                       animation-iteration-count: "infinite"
+-                                       animation-direction: "normal"
+-                                       animation-fill-mode: "none"
+-                                       animation-play-state: "running"
+-                                       animation-name: "ping"
+-                                       animation-timeline: "auto"
+-                                       animation-range-start: "normal"
+-                                       animation-range-end: "normal"
+                                      }}
+                                    >
+                                    <div
+                                      className="absolute rounded-full bg-white"
+                                      style={{
++                                       width: 2.2372675324731426
+-                                       width: "2.32539px"
++                                       height: 2.0407718286837824
+-                                       height: "2.49528px"
++                                       left: "95.35022969926518%"
+-                                       left: "59.8858%"
++                                       top: "18.732594605680386%"
+-                                       top: "67.1498%"
++                                       opacity: 0.3228001527774965
+-                                       opacity: "0.133335"
++                                       animation: "ping 3.1140059633361155s infinite"
+-                                       animation-duration: "5.46363s"
+-                                       animation-timing-function: "ease"
+-                                       animation-delay: "0s"
+-                                       animation-iteration-count: "infinite"
+-                                       animation-direction: "normal"
+-                                       animation-fill-mode: "none"
+-                                       animation-play-state: "running"
+-                                       animation-name: "ping"
+-                                       animation-timeline: "auto"
+-                                       animation-range-start: "normal"
+-                                       animation-range-end: "normal"
+                                      }}
+                                    >
+                                    <div
+                                      className="absolute rounded-full bg-white"
+                                      style={{
++                                       width: 2.523994998822429
+-                                       width: "0.239824px"
++                                       height: 1.4707526834357625
+-                                       height: "0.535721px"
++                                       left: "45.13169739402182%"
+-                                       left: "94.5891%"
++                                       top: "64.14613923097262%"
+-                                       top: "47.7031%"
++                                       opacity: 0.189995204261624
+-                                       opacity: "0.460014"
++                                       animation: "ping 3.057419823753555s infinite"
+-                                       animation-duration: "5.28561s"
+-                                       animation-timing-function: "ease"
+-                                       animation-delay: "0s"
+-                                       animation-iteration-count: "infinite"
+-                                       animation-direction: "normal"
+-                                       animation-fill-mode: "none"
+-                                       animation-play-state: "running"
+-                                       animation-name: "ping"
+-                                       animation-timeline: "auto"
+-                                       animation-range-start: "normal"
+-                                       animation-range-end: "normal"
+                                      }}
+                                    >
+                                    <div
+                                      className="absolute rounded-full bg-white"
+                                      style={{
++                                       width: 1.4192616246912888
+-                                       width: "2.22178px"
++                                       height: 0.6186591070183156
+-                                       height: "2.50986px"
++                                       left: "36.25350782549896%"
+-                                       left: "4.60371%"
++                                       top: "21.53544343841315%"
+-                                       top: "9.32632%"
++                                       opacity: 0.1339220368659624
+-                                       opacity: "0.41944"
++                                       animation: "ping 6.196692507088641s infinite"
+-                                       animation-duration: "4.89969s"
+-                                       animation-timing-function: "ease"
+-                                       animation-delay: "0s"
+-                                       animation-iteration-count: "infinite"
+-                                       animation-direction: "normal"
+-                                       animation-fill-mode: "none"
+-                                       animation-play-state: "running"
+-                                       animation-name: "ping"
+-                                       animation-timeline: "auto"
+-                                       animation-range-start: "normal"
+-                                       animation-range-end: "normal"
+                                      }}
+                                    >
+                                    <div
+                                      className="absolute rounded-full bg-white"
+                                      style={{
++                                       width: 1.019567639623026
+-                                       width: "0.189258px"
++                                       height: 0.8645219563726294
+-                                       height: "2.84001px"
++                                       left: "51.48920989174118%"
+-                                       left: "57.7448%"
++                                       top: "12.205650013286707%"
+-                                       top: "49.6482%"
++                                       opacity: 0.21404726678033384
+-                                       opacity: "0.281791"
++                                       animation: "ping 7.529390440423119s infinite"
+-                                       animation-duration: "7.2646s"
+-                                       animation-timing-function: "ease"
+-                                       animation-delay: "0s"
+-                                       animation-iteration-count: "infinite"
+-                                       animation-direction: "normal"
+-                                       animation-fill-mode: "none"
+-                                       animation-play-state: "running"
+-                                       animation-name: "ping"
+-                                       animation-timeline: "auto"
+-                                       animation-range-start: "normal"
+-                                       animation-range-end: "normal"
+                                      }}
+                                    >
+                                    <div
+                                      className="absolute rounded-full bg-white"
+                                      style={{
++                                       width: 1.5606465676995174
+-                                       width: "0.444955px"
++                                       height: 1.0715012932743229
+-                                       height: "2.58586px"
++                                       left: "26.08115209699259%"
+-                                       left: "39.5445%"
++                                       top: "34.34313016811218%"
+-                                       top: "24.9936%"
++                                       opacity: 0.4448005680503576
+-                                       opacity: "0.341645"
++                                       animation: "ping 3.1212398413391416s infinite"
+-                                       animation-duration: "5.74865s"
+-                                       animation-timing-function: "ease"
+-                                       animation-delay: "0s"
+-                                       animation-iteration-count: "infinite"
+-                                       animation-direction: "normal"
+-                                       animation-fill-mode: "none"
+-                                       animation-play-state: "running"
+-                                       animation-name: "ping"
+-                                       animation-timeline: "auto"
+-                                       animation-range-start: "normal"
+-                                       animation-range-end: "normal"
+                                      }}
+                                    >
+                                    <div
+                                      className="absolute rounded-full bg-white"
+                                      style={{
++                                       width: 1.4371079605561419
+-                                       width: "2.11306px"
++                                       height: 0.4469619499577767
+-                                       height: "1.30723px"
++                                       left: "61.765514761464466%"
+-                                       left: "14.6336%"
++                                       top: "40.74937476205436%"
+-                                       top: "83.6862%"
++                                       opacity: 0.25218445187984306
+-                                       opacity: "0.392208"
++                                       animation: "ping 5.704973452319438s infinite"
+-                                       animation-duration: "6.99965s"
+-                                       animation-timing-function: "ease"
+-                                       animation-delay: "0s"
+-                                       animation-iteration-count: "infinite"
+-                                       animation-direction: "normal"
+-                                       animation-fill-mode: "none"
+-                                       animation-play-state: "running"
+-                                       animation-name: "ping"
+-                                       animation-timeline: "auto"
+-                                       animation-range-start: "normal"
+-                                       animation-range-end: "normal"
+                                      }}
+                                    >
+                                    <div
+                                      className="absolute rounded-full bg-white"
+                                      style={{
++                                       width: 2.79700360918683
+-                                       width: "1.8994px"
++                                       height: 0.26171557639996235
+-                                       height: "0.696369px"
++                                       left: "60.81883553627612%"
+-                                       left: "92.3344%"
++                                       top: "54.301906270508205%"
+-                                       top: "79.1787%"
++                                       opacity: 0.34046275259379266
+-                                       opacity: "0.257737"
++                                       animation: "ping 7.737439159181245s infinite"
+-                                       animation-duration: "7.17282s"
+-                                       animation-timing-function: "ease"
+-                                       animation-delay: "0s"
+-                                       animation-iteration-count: "infinite"
+-                                       animation-direction: "normal"
+-                                       animation-fill-mode: "none"
+-                                       animation-play-state: "running"
+-                                       animation-name: "ping"
+-                                       animation-timeline: "auto"
+-                                       animation-range-start: "normal"
+-                                       animation-range-end: "normal"
+                                      }}
+                                    >
+                                    <div
+                                      className="absolute rounded-full bg-white"
+                                      style={{
++                                       width: 0.5690124577923413
+-                                       width: "1.47502px"
++                                       height: 1.9744611696741077
+-                                       height: "1.99819px"
++                                       left: "6.568069341608762%"
+-                                       left: "48.8039%"
++                                       top: "64.04147905384882%"
+-                                       top: "65.6784%"
++                                       opacity: 0.27909218168952266
+-                                       opacity: "0.509633"
++                                       animation: "ping 6.31698115528972s infinite"
+-                                       animation-duration: "7.64633s"
+-                                       animation-timing-function: "ease"
+-                                       animation-delay: "0s"
+-                                       animation-iteration-count: "infinite"
+-                                       animation-direction: "normal"
+-                                       animation-fill-mode: "none"
+-                                       animation-play-state: "running"
+-                                       animation-name: "ping"
+-                                       animation-timeline: "auto"
+-                                       animation-range-start: "normal"
+-                                       animation-range-end: "normal"
+                                      }}
+                                    >
+                                    <div
+                                      className="absolute rounded-full bg-white"
+                                      style={{
++                                       width: 0.3165440308553066
+-                                       width: "2.01625px"
++                                       height: 2.7643645228195695
+-                                       height: "1.94815px"
++                                       left: "89.83538091105741%"
+-                                       left: "97.9244%"
++                                       top: "46.986512366306144%"
+-                                       top: "87.2568%"
++                                       opacity: 0.5905767083669343
+-                                       opacity: "0.592692"
++                                       animation: "ping 3.235460122801771s infinite"
+-                                       animation-duration: "7.80958s"
+-                                       animation-timing-function: "ease"
+-                                       animation-delay: "0s"
+-                                       animation-iteration-count: "infinite"
+-                                       animation-direction: "normal"
+-                                       animation-fill-mode: "none"
+-                                       animation-play-state: "running"
+-                                       animation-name: "ping"
+-                                       animation-timeline: "auto"
+-                                       animation-range-start: "normal"
+-                                       animation-range-end: "normal"
+                                      }}
+                                    >
+                                    <div
+                                      className="absolute rounded-full bg-white"
+                                      style={{
++                                       width: 1.4156701530095934
+-                                       width: "2.73075px"
++                                       height: 0.10140630359864389
+-                                       height: "0.402645px"
++                                       left: "61.95203076370712%"
+-                                       left: "72.4902%"
++                                       top: "17.168573572004842%"
+-                                       top: "84.1929%"
++                                       opacity: 0.26787670723840684
+-                                       opacity: "0.148689"
++                                       animation: "ping 6.511326038941696s infinite"
+-                                       animation-duration: "3.79739s"
+-                                       animation-timing-function: "ease"
+-                                       animation-delay: "0s"
+-                                       animation-iteration-count: "infinite"
+-                                       animation-direction: "normal"
+-                                       animation-fill-mode: "none"
+-                                       animation-play-state: "running"
+-                                       animation-name: "ping"
+-                                       animation-timeline: "auto"
+-                                       animation-range-start: "normal"
+-                                       animation-range-end: "normal"
+                                      }}
+                                    >
+                                    <div
+                                      className="absolute rounded-full bg-white"
+                                      style={{
++                                       width: 2.9684292816434863
+-                                       width: "1.77023px"
++                                       height: 1.5954121612935976
+-                                       height: "2.67422px"
++                                       left: "93.17108002458609%"
+-                                       left: "2.4072%"
++                                       top: "39.75127938371017%"
+-                                       top: "51.1811%"
++                                       opacity: 0.4657091995636522
+-                                       opacity: "0.572675"
++                                       animation: "ping 7.787066203694417s infinite"
+-                                       animation-duration: "6.10818s"
+-                                       animation-timing-function: "ease"
+-                                       animation-delay: "0s"
+-                                       animation-iteration-count: "infinite"
+-                                       animation-direction: "normal"
+-                                       animation-fill-mode: "none"
+-                                       animation-play-state: "running"
+-                                       animation-name: "ping"
+-                                       animation-timeline: "auto"
+-                                       animation-range-start: "normal"
+-                                       animation-range-end: "normal"
+                                      }}
+                                    >
+                                    <div
+                                      className="absolute rounded-full bg-white"
+                                      style={{
++                                       width: 0.2938489157828772
+-                                       width: "1.62234px"
++                                       height: 1.9749045933775577
+-                                       height: "1.39161px"
++                                       left: "3.4810599627984495%"
+-                                       left: "34.4332%"
++                                       top: "84.5019515578949%"
+-                                       top: "75.1125%"
++                                       opacity: 0.30579317723226407
+-                                       opacity: "0.11538"
++                                       animation: "ping 4.95645696267439s infinite"
+-                                       animation-duration: "4.02528s"
+-                                       animation-timing-function: "ease"
+-                                       animation-delay: "0s"
+-                                       animation-iteration-count: "infinite"
+-                                       animation-direction: "normal"
+-                                       animation-fill-mode: "none"
+-                                       animation-play-state: "running"
+-                                       animation-name: "ping"
+-                                       animation-timeline: "auto"
+-                                       animation-range-start: "normal"
+-                                       animation-range-end: "normal"
+                                      }}
+                                    >
+                                    <div
+                                      className="absolute rounded-full bg-white"
+                                      style={{
++                                       width: 0.6763478834264907
+-                                       width: "1.86209px"
++                                       height: 0.20629128265177665
+-                                       height: "0.963651px"
++                                       left: "58.38855791779069%"
+-                                       left: "88.7769%"
++                                       top: "4.6913567980915065%"
+-                                       top: "73.8616%"
++                                       opacity: 0.35342726260026236
+-                                       opacity: "0.547259"
++                                       animation: "ping 3.4064764802811105s infinite"
+-                                       animation-duration: "6.26733s"
+-                                       animation-timing-function: "ease"
+-                                       animation-delay: "0s"
+-                                       animation-iteration-count: "infinite"
+-                                       animation-direction: "normal"
+-                                       animation-fill-mode: "none"
+-                                       animation-play-state: "running"
+-                                       animation-name: "ping"
+-                                       animation-timeline: "auto"
+-                                       animation-range-start: "normal"
+-                                       animation-range-end: "normal"
+                                      }}
+                                    >
+                                    <div
+                                      className="absolute rounded-full bg-white"
+                                      style={{
++                                       width: 1.8525896251788248
+-                                       width: "0.480023px"
++                                       height: 1.978813693568134
+-                                       height: "1.65651px"
++                                       left: "56.7306476416678%"
+-                                       left: "44.2436%"
++                                       top: "19.403943101185263%"
+-                                       top: "83.1062%"
++                                       opacity: 0.36865915089427326
+-                                       opacity: "0.180897"
++                                       animation: "ping 3.5040307388060716s infinite"
+-                                       animation-duration: "5.65959s"
+-                                       animation-timing-function: "ease"
+-                                       animation-delay: "0s"
+-                                       animation-iteration-count: "infinite"
+-                                       animation-direction: "normal"
+-                                       animation-fill-mode: "none"
+-                                       animation-play-state: "running"
+-                                       animation-name: "ping"
+-                                       animation-timeline: "auto"
+-                                       animation-range-start: "normal"
+-                                       animation-range-end: "normal"
+                                      }}
+                                    >
+                                    <div
+                                      className="absolute rounded-full bg-white"
+                                      style={{
++                                       width: 2.894113770675202
+-                                       width: "1.00022px"
++                                       height: 0.42104379327430985
+-                                       height: "2.46206px"
++                                       left: "36.99843987116329%"
+-                                       left: "87.5032%"
++                                       top: "80.11930504166182%"
+-                                       top: "75.7745%"
++                                       opacity: 0.585850303052219
+-                                       opacity: "0.359561"
++                                       animation: "ping 4.19739833716989s infinite"
+-                                       animation-duration: "6.57359s"
+-                                       animation-timing-function: "ease"
+-                                       animation-delay: "0s"
+-                                       animation-iteration-count: "infinite"
+-                                       animation-direction: "normal"
+-                                       animation-fill-mode: "none"
+-                                       animation-play-state: "running"
+-                                       animation-name: "ping"
+-                                       animation-timeline: "auto"
+-                                       animation-range-start: "normal"
+-                                       animation-range-end: "normal"
+                                      }}
+                                    >
+                                    <div
+                                      className="absolute rounded-full bg-white"
+                                      style={{
++                                       width: 0.5134868872336736
+-                                       width: "1.98551px"
++                                       height: 0.4785386635783908
+-                                       height: "0.482754px"
++                                       left: "63.33935993649658%"
+-                                       left: "79.9184%"
++                                       top: "96.29560145905155%"
+-                                       top: "28.4194%"
++                                       opacity: 0.3725744789485994
+-                                       opacity: "0.247548"
++                                       animation: "ping 3.630625129554886s infinite"
+-                                       animation-duration: "7.96888s"
+-                                       animation-timing-function: "ease"
+-                                       animation-delay: "0s"
+-                                       animation-iteration-count: "infinite"
+-                                       animation-direction: "normal"
+-                                       animation-fill-mode: "none"
+-                                       animation-play-state: "running"
+-                                       animation-name: "ping"
+-                                       animation-timeline: "auto"
+-                                       animation-range-start: "normal"
+-                                       animation-range-end: "normal"
+                                      }}
+                                    >
+                                    <div
+                                      className="absolute rounded-full bg-white"
+                                      style={{
++                                       width: 2.280168975222714
+-                                       width: "1.35991px"
++                                       height: 1.9587310396950717
+-                                       height: "1.92625px"
++                                       left: "70.12067961916738%"
+-                                       left: "84.6116%"
++                                       top: "82.44799083549013%"
+-                                       top: "37.8143%"
++                                       opacity: 0.5181682562185004
+-                                       opacity: "0.404749"
++                                       animation: "ping 7.216019030516304s infinite"
+-                                       animation-duration: "7.83007s"
+-                                       animation-timing-function: "ease"
+-                                       animation-delay: "0s"
+-                                       animation-iteration-count: "infinite"
+-                                       animation-direction: "normal"
+-                                       animation-fill-mode: "none"
+-                                       animation-play-state: "running"
+-                                       animation-name: "ping"
+-                                       animation-timeline: "auto"
+-                                       animation-range-start: "normal"
+-                                       animation-range-end: "normal"
+                                      }}
+                                    >
+                                    <div
+                                      className="absolute rounded-full bg-white"
+                                      style={{
++                                       width: 0.4230568893413571
+-                                       width: "1.36679px"
++                                       height: 1.6358307306452002
+-                                       height: "0.391789px"
++                                       left: "31.576442315355834%"
+-                                       left: "57.985%"
++                                       top: "61.24299653641615%"
+-                                       top: "14.9616%"
++                                       opacity: 0.11268632699989531
+-                                       opacity: "0.585381"
++                                       animation: "ping 6.226160843718006s infinite"
+-                                       animation-duration: "4.31015s"
+-                                       animation-timing-function: "ease"
+-                                       animation-delay: "0s"
+-                                       animation-iteration-count: "infinite"
+-                                       animation-direction: "normal"
+-                                       animation-fill-mode: "none"
+-                                       animation-play-state: "running"
+-                                       animation-name: "ping"
+-                                       animation-timeline: "auto"
+-                                       animation-range-start: "normal"
+-                                       animation-range-end: "normal"
+                                      }}
+                                    >
+                                    <div
+                                      className="absolute rounded-full bg-white"
+                                      style={{
++                                       width: 0.010244034742579844
+-                                       width: "2.88009px"
++                                       height: 1.46168656502415
+-                                       height: "0.706246px"
++                                       left: "7.372514205839864%"
+-                                       left: "88.2325%"
++                                       top: "6.655387643422506%"
+-                                       top: "25.4075%"
++                                       opacity: 0.2871460900369206
+-                                       opacity: "0.466244"
++                                       animation: "ping 7.568377219558365s infinite"
+-                                       animation-duration: "4.78362s"
+-                                       animation-timing-function: "ease"
+-                                       animation-delay: "0s"
+-                                       animation-iteration-count: "infinite"
+-                                       animation-direction: "normal"
+-                                       animation-fill-mode: "none"
+-                                       animation-play-state: "running"
+-                                       animation-name: "ping"
+-                                       animation-timeline: "auto"
+-                                       animation-range-start: "normal"
+-                                       animation-range-end: "normal"
+                                      }}
+                                    >
+                                    <div
+                                      className="absolute rounded-full bg-white"
+                                      style={{
++                                       width: 2.0649546097905698
+-                                       width: "1.93795px"
++                                       height: 1.7589325229648956
+-                                       height: "2.38593px"
++                                       left: "18.668184512287624%"
+-                                       left: "86.1804%"
++                                       top: "58.54810458542392%"
+-                                       top: "60.7623%"
++                                       opacity: 0.13245309775072858
+-                                       opacity: "0.513678"
++                                       animation: "ping 5.88712272644071s infinite"
+-                                       animation-duration: "6.25628s"
+-                                       animation-timing-function: "ease"
+-                                       animation-delay: "0s"
+-                                       animation-iteration-count: "infinite"
+-                                       animation-direction: "normal"
+-                                       animation-fill-mode: "none"
+-                                       animation-play-state: "running"
+-                                       animation-name: "ping"
+-                                       animation-timeline: "auto"
+-                                       animation-range-start: "normal"
+-                                       animation-range-end: "normal"
+                                      }}
+                                    >
+                                    <div
+                                      className="absolute rounded-full bg-white"
+                                      style={{
++                                       width: 1.1654546511097643
+-                                       width: "1.01068px"
++                                       height: 1.9059401596740924
+-                                       height: "1.95719px"
++                                       left: "63.520728231215294%"
+-                                       left: "53.8797%"
++                                       top: "63.33332835585518%"
+-                                       top: "90.7493%"
++                                       opacity: 0.4799983423615092
+-                                       opacity: "0.423193"
++                                       animation: "ping 4.020148964758197s infinite"
+-                                       animation-duration: "3.5273s"
+-                                       animation-timing-function: "ease"
+-                                       animation-delay: "0s"
+-                                       animation-iteration-count: "infinite"
+-                                       animation-direction: "normal"
+-                                       animation-fill-mode: "none"
+-                                       animation-play-state: "running"
+-                                       animation-name: "ping"
+-                                       animation-timeline: "auto"
+-                                       animation-range-start: "normal"
+-                                       animation-range-end: "normal"
+                                      }}
+                                    >
+                                    <div
+                                      className="absolute rounded-full bg-white"
+                                      style={{
++                                       width: 2.4095865826844873
+-                                       width: "1.11408px"
++                                       height: 2.6798001393582958
+-                                       height: "1.50702px"
++                                       left: "65.30894566203027%"
+-                                       left: "20.6823%"
++                                       top: "79.66116560112873%"
+-                                       top: "20.5707%"
++                                       opacity: 0.47196250403621065
+-                                       opacity: "0.584499"
++                                       animation: "ping 4.187060574493053s infinite"
+-                                       animation-duration: "5.49496s"
+-                                       animation-timing-function: "ease"
+-                                       animation-delay: "0s"
+-                                       animation-iteration-count: "infinite"
+-                                       animation-direction: "normal"
+-                                       animation-fill-mode: "none"
+-                                       animation-play-state: "running"
+-                                       animation-name: "ping"
+-                                       animation-timeline: "auto"
+-                                       animation-range-start: "normal"
+-                                       animation-range-end: "normal"
+                                      }}
+                                    >
+                                    <div
+                                      className="absolute rounded-full bg-white"
+                                      style={{
++                                       width: 2.365479531523629
+-                                       width: "2.83258px"
++                                       height: 1.8312949475396656
+-                                       height: "2.63828px"
++                                       left: "44.78501231705706%"
+-                                       left: "86.0142%"
++                                       top: "15.832707409393388%"
+-                                       top: "14.2452%"
++                                       opacity: 0.4904225924014781
+-                                       opacity: "0.159579"
++                                       animation: "ping 5.2639341173302s infinite"
+-                                       animation-duration: "6.52048s"
+-                                       animation-timing-function: "ease"
+-                                       animation-delay: "0s"
+-                                       animation-iteration-count: "infinite"
+-                                       animation-direction: "normal"
+-                                       animation-fill-mode: "none"
+-                                       animation-play-state: "running"
+-                                       animation-name: "ping"
+-                                       animation-timeline: "auto"
+-                                       animation-range-start: "normal"
+-                                       animation-range-end: "normal"
+                                      }}
+                                    >
+                                    <div
+                                      className="absolute rounded-full bg-white"
+                                      style={{
++                                       width: 1.6997419861622316
+-                                       width: "0.561721px"
++                                       height: 0.24888249849046862
+-                                       height: "1.90888px"
++                                       left: "31.620106694906248%"
+-                                       left: "94.804%"
++                                       top: "12.896357327876661%"
+-                                       top: "10.9851%"
++                                       opacity: 0.23350990734251073
+-                                       opacity: "0.436567"
++                                       animation: "ping 4.912608292666698s infinite"
+-                                       animation-duration: "5.99457s"
+-                                       animation-timing-function: "ease"
+-                                       animation-delay: "0s"
+-                                       animation-iteration-count: "infinite"
+-                                       animation-direction: "normal"
+-                                       animation-fill-mode: "none"
+-                                       animation-play-state: "running"
+-                                       animation-name: "ping"
+-                                       animation-timeline: "auto"
+-                                       animation-range-start: "normal"
+-                                       animation-range-end: "normal"
+                                      }}
+                                    >
+                                    <div
+                                      className="absolute rounded-full bg-white"
+                                      style={{
++                                       width: 0.6126122159735619
+-                                       width: "2.40917px"
++                                       height: 1.0408353119129932
+-                                       height: "1.63101px"
++                                       left: "12.977826441858397%"
+-                                       left: "67.051%"
++                                       top: "50.10163228596832%"
+-                                       top: "36.2042%"
++                                       opacity: 0.48753393877669626
+-                                       opacity: "0.420315"
++                                       animation: "ping 6.870341479801311s infinite"
+-                                       animation-duration: "5.92225s"
+-                                       animation-timing-function: "ease"
+-                                       animation-delay: "0s"
+-                                       animation-iteration-count: "infinite"
+-                                       animation-direction: "normal"
+-                                       animation-fill-mode: "none"
+-                                       animation-play-state: "running"
+-                                       animation-name: "ping"
+-                                       animation-timeline: "auto"
+-                                       animation-range-start: "normal"
+-                                       animation-range-end: "normal"
+                                      }}
+                                    >
+                                    <div
+                                      className="absolute rounded-full bg-white"
+                                      style={{
++                                       width: 1.9161648959273727
+-                                       width: "0.375945px"
++                                       height: 0.9570914185787809
+-                                       height: "0.519258px"
++                                       left: "52.79776859084446%"
+-                                       left: "20.0456%"
++                                       top: "65.41908504513168%"
+-                                       top: "58.2713%"
++                                       opacity: 0.40025497115544195
+-                                       opacity: "0.412099"
++                                       animation: "ping 6.23380444359195s infinite"
+-                                       animation-duration: "6.03539s"
+-                                       animation-timing-function: "ease"
+-                                       animation-delay: "0s"
+-                                       animation-iteration-count: "infinite"
+-                                       animation-direction: "normal"
+-                                       animation-fill-mode: "none"
+-                                       animation-play-state: "running"
+-                                       animation-name: "ping"
+-                                       animation-timeline: "auto"
+-                                       animation-range-start: "normal"
+-                                       animation-range-end: "normal"
+                                      }}
+                                    >
+                                    <div
+                                      className="absolute rounded-full bg-white"
+                                      style={{
++                                       width: 2.2279267515356524
+-                                       width: "2.14601px"
++                                       height: 0.8234579457369023
+-                                       height: "2.46199px"
++                                       left: "31.17985314213102%"
+-                                       left: "71.8659%"
++                                       top: "11.794171232724826%"
+-                                       top: "84.6822%"
++                                       opacity: 0.5995316605153529
+-                                       opacity: "0.346928"
++                                       animation: "ping 3.7529817405544517s infinite"
+-                                       animation-duration: "4.00355s"
+-                                       animation-timing-function: "ease"
+-                                       animation-delay: "0s"
+-                                       animation-iteration-count: "infinite"
+-                                       animation-direction: "normal"
+-                                       animation-fill-mode: "none"
+-                                       animation-play-state: "running"
+-                                       animation-name: "ping"
+-                                       animation-timeline: "auto"
+-                                       animation-range-start: "normal"
+-                                       animation-range-end: "normal"
+                                      }}
+                                    >
+                                    <div
+                                      className="absolute rounded-full bg-white"
+                                      style={{
++                                       width: 0.539279233194951
+-                                       width: "1.47811px"
++                                       height: 0.5545475074635093
+-                                       height: "2.88393px"
++                                       left: "65.1503473827683%"
+-                                       left: "79.2668%"
++                                       top: "61.158939036102346%"
+-                                       top: "53.2098%"
++                                       opacity: 0.10817560814225921
+-                                       opacity: "0.376102"
++                                       animation: "ping 7.250345579071283s infinite"
+-                                       animation-duration: "3.85194s"
+-                                       animation-timing-function: "ease"
+-                                       animation-delay: "0s"
+-                                       animation-iteration-count: "infinite"
+-                                       animation-direction: "normal"
+-                                       animation-fill-mode: "none"
+-                                       animation-play-state: "running"
+-                                       animation-name: "ping"
+-                                       animation-timeline: "auto"
+-                                       animation-range-start: "normal"
+-                                       animation-range-end: "normal"
+                                      }}
+                                    >
+                                    <div
+                                      className="absolute rounded-full bg-white"
+                                      style={{
++                                       width: 1.7255668914548528
+-                                       width: "0.864015px"
++                                       height: 0.14989501213650425
+-                                       height: "0.247665px"
++                                       left: "86.224968932082%"
+-                                       left: "34.5365%"
++                                       top: "91.25591618168207%"
+-                                       top: "92.6206%"
++                                       opacity: 0.23494805788564468
+-                                       opacity: "0.325454"
++                                       animation: "ping 3.1794118753864673s infinite"
+-                                       animation-duration: "4.2716s"
+-                                       animation-timing-function: "ease"
+-                                       animation-delay: "0s"
+-                                       animation-iteration-count: "infinite"
+-                                       animation-direction: "normal"
+-                                       animation-fill-mode: "none"
+-                                       animation-play-state: "running"
+-                                       animation-name: "ping"
+-                                       animation-timeline: "auto"
+-                                       animation-range-start: "normal"
+-                                       animation-range-end: "normal"
+                                      }}
+                                    >
+                                    <div
+                                      className="absolute rounded-full bg-white"
+                                      style={{
++                                       width: 2.365157981074983
+-                                       width: "0.0318311px"
++                                       height: 2.5914379258222273
+-                                       height: "0.553714px"
++                                       left: "45.14915196964739%"
+-                                       left: "95.5701%"
++                                       top: "32.52960729104342%"
+-                                       top: "70.7009%"
++                                       opacity: 0.30249882527124017
+-                                       opacity: "0.146544"
++                                       animation: "ping 4.4440996068496865s infinite"
+-                                       animation-duration: "7.9183s"
+-                                       animation-timing-function: "ease"
+-                                       animation-delay: "0s"
+-                                       animation-iteration-count: "infinite"
+-                                       animation-direction: "normal"
+-                                       animation-fill-mode: "none"
+-                                       animation-play-state: "running"
+-                                       animation-name: "ping"
+-                                       animation-timeline: "auto"
+-                                       animation-range-start: "normal"
+-                                       animation-range-end: "normal"
+                                      }}
+                                    >
+                                    <div
+                                      className="absolute rounded-full bg-white"
+                                      style={{
++                                       width: 2.1327430255684714
+-                                       width: "2.39809px"
++                                       height: 0.7589141753945399
+-                                       height: "1.95118px"
++                                       left: "41.587926765247595%"
+-                                       left: "91.6209%"
++                                       top: "38.896989548943594%"
+-                                       top: "98.0603%"
++                                       opacity: 0.17024710319545103
+-                                       opacity: "0.128325"
++                                       animation: "ping 3.4255124243604906s infinite"
+-                                       animation-duration: "3.78099s"
+-                                       animation-timing-function: "ease"
+-                                       animation-delay: "0s"
+-                                       animation-iteration-count: "infinite"
+-                                       animation-direction: "normal"
+-                                       animation-fill-mode: "none"
+-                                       animation-play-state: "running"
+-                                       animation-name: "ping"
+-                                       animation-timeline: "auto"
+-                                       animation-range-start: "normal"
+-                                       animation-range-end: "normal"
+                                      }}
+                                    >
+                                    <div
+                                      className="absolute rounded-full bg-white"
+                                      style={{
++                                       width: 2.713268205594153
+-                                       width: "2.38936px"
++                                       height: 0.7024817654023567
+-                                       height: "1.1215px"
++                                       left: "15.238703293103606%"
+-                                       left: "30.9756%"
++                                       top: "17.353895276698474%"
+-                                       top: "6.84898%"
++                                       opacity: 0.26844636508474173
+-                                       opacity: "0.294869"
++                                       animation: "ping 4.0001981504882895s infinite"
+-                                       animation-duration: "5.04147s"
+-                                       animation-timing-function: "ease"
+-                                       animation-delay: "0s"
+-                                       animation-iteration-count: "infinite"
+-                                       animation-direction: "normal"
+-                                       animation-fill-mode: "none"
+-                                       animation-play-state: "running"
+-                                       animation-name: "ping"
+-                                       animation-timeline: "auto"
+-                                       animation-range-start: "normal"
+-                                       animation-range-end: "normal"
+                                      }}
+                                    >
+                                    <div
+                                      className="absolute rounded-full bg-white"
+                                      style={{
++                                       width: 0.9942800299329261
+-                                       width: "1.63382px"
++                                       height: 0.9634085976187051
+-                                       height: "2.41078px"
++                                       left: "85.33691013347988%"
+-                                       left: "76.9327%"
++                                       top: "49.519432727282364%"
+-                                       top: "96.1855%"
++                                       opacity: 0.4648968883325355
+-                                       opacity: "0.179537"
++                                       animation: "ping 6.220232495147415s infinite"
+-                                       animation-duration: "7.98521s"
+-                                       animation-timing-function: "ease"
+-                                       animation-delay: "0s"
+-                                       animation-iteration-count: "infinite"
+-                                       animation-direction: "normal"
+-                                       animation-fill-mode: "none"
+-                                       animation-play-state: "running"
+-                                       animation-name: "ping"
+-                                       animation-timeline: "auto"
+-                                       animation-range-start: "normal"
+-                                       animation-range-end: "normal"
+                                      }}
+                                    >
+                                    <div
+                                      className="absolute rounded-full bg-white"
+                                      style={{
++                                       width: 2.6286474350929963
+-                                       width: "2.65148px"
++                                       height: 0.6390230591503258
+-                                       height: "0.683185px"
++                                       left: "86.75419726044292%"
+-                                       left: "67.685%"
++                                       top: "65.67974107382841%"
+-                                       top: "47.0024%"
++                                       opacity: 0.1596474920194997
+-                                       opacity: "0.489184"
++                                       animation: "ping 3.4212472650090877s infinite"
+-                                       animation-duration: "7.66695s"
+-                                       animation-timing-function: "ease"
+-                                       animation-delay: "0s"
+-                                       animation-iteration-count: "infinite"
+-                                       animation-direction: "normal"
+-                                       animation-fill-mode: "none"
+-                                       animation-play-state: "running"
+-                                       animation-name: "ping"
+-                                       animation-timeline: "auto"
+-                                       animation-range-start: "normal"
+-                                       animation-range-end: "normal"
+                                      }}
+                                    >
+                                    <div
+                                      className="absolute rounded-full bg-white"
+                                      style={{
++                                       width: 2.4518606723660734
+-                                       width: "0.758463px"
++                                       height: 0.03284569294167239
+-                                       height: "1.77061px"
++                                       left: "20.459306267082766%"
+-                                       left: "29.4505%"
++                                       top: "73.94049897748015%"
+-                                       top: "45.3197%"
++                                       opacity: 0.5946627366182794
+-                                       opacity: "0.246455"
++                                       animation: "ping 5.565029708553601s infinite"
+-                                       animation-duration: "3.97121s"
+-                                       animation-timing-function: "ease"
+-                                       animation-delay: "0s"
+-                                       animation-iteration-count: "infinite"
+-                                       animation-direction: "normal"
+-                                       animation-fill-mode: "none"
+-                                       animation-play-state: "running"
+-                                       animation-name: "ping"
+-                                       animation-timeline: "auto"
+-                                       animation-range-start: "normal"
+-                                       animation-range-end: "normal"
+                                      }}
+                                    >
+                                    <div
+                                      className="absolute rounded-full bg-white"
+                                      style={{
++                                       width: 2.6039695700922216
+-                                       width: "0.0237492px"
++                                       height: 1.5141853622405819
+-                                       height: "1.74071px"
++                                       left: "54.192961672601704%"
+-                                       left: "44.871%"
++                                       top: "10.291468476750264%"
+-                                       top: "19.4611%"
++                                       opacity: 0.24317698673227575
+-                                       opacity: "0.522816"
++                                       animation: "ping 4.756255577837439s infinite"
+-                                       animation-duration: "6.315s"
+-                                       animation-timing-function: "ease"
+-                                       animation-delay: "0s"
+-                                       animation-iteration-count: "infinite"
+-                                       animation-direction: "normal"
+-                                       animation-fill-mode: "none"
+-                                       animation-play-state: "running"
+-                                       animation-name: "ping"
+-                                       animation-timeline: "auto"
+-                                       animation-range-start: "normal"
+-                                       animation-range-end: "normal"
+                                      }}
+                                    >
+                                    <div
+                                      className="absolute rounded-full bg-white"
+                                      style={{
++                                       width: 2.916032875812716
+-                                       width: "1.69993px"
++                                       height: 2.4505622435068437
+-                                       height: "0.680074px"
++                                       left: "72.3034784855847%"
+-                                       left: "23.3105%"
++                                       top: "22.654577997043667%"
+-                                       top: "19.8491%"
++                                       opacity: 0.18821653475330266
+-                                       opacity: "0.413761"
++                                       animation: "ping 5.05821425935551s infinite"
+-                                       animation-duration: "3.35935s"
+-                                       animation-timing-function: "ease"
+-                                       animation-delay: "0s"
+-                                       animation-iteration-count: "infinite"
+-                                       animation-direction: "normal"
+-                                       animation-fill-mode: "none"
+-                                       animation-play-state: "running"
+-                                       animation-name: "ping"
+-                                       animation-timeline: "auto"
+-                                       animation-range-start: "normal"
+-                                       animation-range-end: "normal"
+                                      }}
+                                    >
+                                    <div
+                                      className="absolute rounded-full bg-white"
+                                      style={{
++                                       width: 2.8323512821385988
+-                                       width: "0.479195px"
++                                       height: 2.8354305549223673
+-                                       height: "0.898867px"
++                                       left: "70.65826985610357%"
+-                                       left: "82.6117%"
++                                       top: "94.22233476211326%"
+-                                       top: "81.5321%"
++                                       opacity: 0.5081949267821013
+-                                       opacity: "0.357407"
++                                       animation: "ping 5.81067985544606s infinite"
+-                                       animation-duration: "7.18042s"
+-                                       animation-timing-function: "ease"
+-                                       animation-delay: "0s"
+-                                       animation-iteration-count: "infinite"
+-                                       animation-direction: "normal"
+-                                       animation-fill-mode: "none"
+-                                       animation-play-state: "running"
+-                                       animation-name: "ping"
+-                                       animation-timeline: "auto"
+-                                       animation-range-start: "normal"
+-                                       animation-range-end: "normal"
+                                      }}
+                                    >
+                                    <div
+                                      className="absolute rounded-full bg-white"
+                                      style={{
++                                       width: 0.24901573160521073
+-                                       width: "2.33984px"
++                                       height: 1.0328134283368882
+-                                       height: "1.77038px"
++                                       left: "62.678977204149554%"
+-                                       left: "72.37%"
++                                       top: "96.17025335885833%"
+-                                       top: "53.5271%"
++                                       opacity: 0.15940674773417016
+-                                       opacity: "0.155218"
++                                       animation: "ping 7.7658603174805165s infinite"
+-                                       animation-duration: "4.00155s"
+-                                       animation-timing-function: "ease"
+-                                       animation-delay: "0s"
+-                                       animation-iteration-count: "infinite"
+-                                       animation-direction: "normal"
+-                                       animation-fill-mode: "none"
+-                                       animation-play-state: "running"
+-                                       animation-name: "ping"
+-                                       animation-timeline: "auto"
+-                                       animation-range-start: "normal"
+-                                       animation-range-end: "normal"
+                                      }}
+                                    >
+                                    <div
+                                      className="absolute rounded-full bg-white"
+                                      style={{
++                                       width: 2.5744342833174976
+-                                       width: "0.195209px"
++                                       height: 1.4173588360541478
+-                                       height: "0.665781px"
++                                       left: "27.40587484761078%"
+-                                       left: "9.80144%"
++                                       top: "4.962506913224384%"
+-                                       top: "63.1495%"
++                                       opacity: 0.5132892367058457
+-                                       opacity: "0.137481"
++                                       animation: "ping 3.667819211785795s infinite"
+-                                       animation-duration: "4.346s"
+-                                       animation-timing-function: "ease"
+-                                       animation-delay: "0s"
+-                                       animation-iteration-count: "infinite"
+-                                       animation-direction: "normal"
+-                                       animation-fill-mode: "none"
+-                                       animation-play-state: "running"
+-                                       animation-name: "ping"
+-                                       animation-timeline: "auto"
+-                                       animation-range-start: "normal"
+-                                       animation-range-end: "normal"
+                                      }}
+                                    >
+                                    <div
+                                      className="absolute rounded-full bg-white"
+                                      style={{
++                                       width: 1.4386321591575764
+-                                       width: "0.455199px"
++                                       height: 0.37434152834733336
+-                                       height: "2.0684px"
++                                       left: "5.4296772534087605%"
+-                                       left: "47.2809%"
++                                       top: "1.7451769440997134%"
+-                                       top: "68.5892%"
++                                       opacity: 0.4594116730849529
+-                                       opacity: "0.23149"
++                                       animation: "ping 5.586778884615447s infinite"
+-                                       animation-duration: "3.61106s"
+-                                       animation-timing-function: "ease"
+-                                       animation-delay: "0s"
+-                                       animation-iteration-count: "infinite"
+-                                       animation-direction: "normal"
+-                                       animation-fill-mode: "none"
+-                                       animation-play-state: "running"
+-                                       animation-name: "ping"
+-                                       animation-timeline: "auto"
+-                                       animation-range-start: "normal"
+-                                       animation-range-end: "normal"
+                                      }}
+                                    >
+                                    <div
+                                      className="absolute rounded-full bg-white"
+                                      style={{
++                                       width: 0.7049337257076129
+-                                       width: "2.4587px"
++                                       height: 0.5144670291655746
+-                                       height: "0.270169px"
++                                       left: "92.12672689927696%"
+-                                       left: "68.2872%"
++                                       top: "20.097952545243146%"
+-                                       top: "45.781%"
++                                       opacity: 0.30576692308062126
+-                                       opacity: "0.369624"
++                                       animation: "ping 5.204008817016652s infinite"
+-                                       animation-duration: "3.30609s"
+-                                       animation-timing-function: "ease"
+-                                       animation-delay: "0s"
+-                                       animation-iteration-count: "infinite"
+-                                       animation-direction: "normal"
+-                                       animation-fill-mode: "none"
+-                                       animation-play-state: "running"
+-                                       animation-name: "ping"
+-                                       animation-timeline: "auto"
+-                                       animation-range-start: "normal"
+-                                       animation-range-end: "normal"
+                                      }}
+                                    >
+                                    <div
+                                      className="absolute rounded-full bg-white"
+                                      style={{
++                                       width: 2.5434520191243477
+-                                       width: "1.95942px"
++                                       height: 2.824379516556736
+-                                       height: "1.24425px"
++                                       left: "74.61769836891973%"
+-                                       left: "97.9107%"
++                                       top: "14.618178020167926%"
+-                                       top: "68.3359%"
++                                       opacity: 0.373704550516354
+-                                       opacity: "0.509568"
++                                       animation: "ping 7.643190226081904s infinite"
+-                                       animation-duration: "3.84919s"
+-                                       animation-timing-function: "ease"
+-                                       animation-delay: "0s"
+-                                       animation-iteration-count: "infinite"
+-                                       animation-direction: "normal"
+-                                       animation-fill-mode: "none"
+-                                       animation-play-state: "running"
+-                                       animation-name: "ping"
+-                                       animation-timeline: "auto"
+-                                       animation-range-start: "normal"
+-                                       animation-range-end: "normal"
+                                      }}
+                                    >
+                                  ...
+                  ...
+ 
+    at <unknown> (file:///Users/chaitanya/Desktop/Work/Portfolio site template/.next/dev/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:3439:25)
+    at runWithFiberInDEV (file:///Users/chaitanya/Desktop/Work/Portfolio site template/.next/dev/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:965:74)
+    at emitPendingHydrationWarnings (file:///Users/chaitanya/Desktop/Work/Portfolio site template/.next/dev/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:3438:13)
+    at completeWork (file:///Users/chaitanya/Desktop/Work/Portfolio site template/.next/dev/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:6885:102)
+    at runWithFiberInDEV (file:///Users/chaitanya/Desktop/Work/Portfolio site template/.next/dev/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:965:131)
+    at completeUnitOfWork (file:///Users/chaitanya/Desktop/Work/Portfolio site template/.next/dev/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:9622:23)
+    at performUnitOfWork (file:///Users/chaitanya/Desktop/Work/Portfolio site template/.next/dev/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:9557:28)
+    at workLoopConcurrentByScheduler (file:///Users/chaitanya/Desktop/Work/Portfolio site template/.next/dev/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:9551:58)
+    at renderRootConcurrent (file:///Users/chaitanya/Desktop/Work/Portfolio site template/.next/dev/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:9534:71)
+    at performWorkOnRoot (file:///Users/chaitanya/Desktop/Work/Portfolio site template/.next/dev/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:9061:150)
+    at performWorkOnRootViaSchedulerTask (file:///Users/chaitanya/Desktop/Work/Portfolio site template/.next/dev/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:10255:9)
+    at MessagePort.performWorkUntilDeadline (file:///Users/chaitanya/Desktop/Work/Portfolio site template/.next/dev/static/chunks/node_modules_next_dist_compiled_0rpq4pf._.js:2647:64) (file:///Users/chaitanya/Desktop/Work/Portfolio site template/.next/dev/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:3439:25)
+✓ Compiled in 353ms
+✓ Compiled in 79ms
+✓ Compiled in 56ms
+ GET / 200 in 96ms (next.js: 14ms, application-code: 82ms)
+[browser] A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <HotReload globalError={[...]} webSocket={WebSocket} staticIndicatorState={{pathname:null, ...}}>
+      <AppDevOverlayErrorBoundary globalError={[...]}>
+        <ReplaySsrOnlyErrors>
+        <DevRootHTTPAccessFallbackBoundary>
+          <HTTPAccessFallbackBoundary notFound={<NotAllowedRootHTTPFallbackError>}>
+            <HTTPAccessFallbackErrorBoundary pathname="/" notFound={<NotAllowedRootHTTPFallbackError>} ...>
+              <RedirectBoundary>
+                <RedirectErrorBoundary router={{...}}>
+                  <Head>
+                  <__next_root_layout_boundary__>
+                    <SegmentViewNode type="layout" pagePath="layout.tsx">
+                      <SegmentTrieNode>
+                      <link>
+                      <script>
+                      <script>
+                      <RootLayout>
+                        <html
+                          lang="en"
+                          className="inter_c15e96cb-module__0bjUvq__variable scroll-smooth"
+-                         data-kantu="1"
+                        >
+                          ...
+                            <ExperienceSection>
+                              <ExperienceV6>
+                                <section id="experience" className="section-pa..." style={{...}}>
+                                  <div className="absolute i...">
+                                    <div
+                                      className="absolute rounded-full bg-white"
+                                      style={{
++                                       width: 0.5318521010468765
+-                                       width: "0.705489px"
++                                       height: 2.2981471886653053
+-                                       height: "0.395416px"
++                                       left: "33.96232385540321%"
+-                                       left: "46.2633%"
++                                       top: "65.92321666205761%"
+-                                       top: "29.2848%"
++                                       opacity: 0.5250916000049328
+-                                       opacity: "0.208896"
++                                       animation: "ping 6.567584579621718s infinite"
+-                                       animation-duration: "7.84458s"
+-                                       animation-timing-function: "ease"
+-                                       animation-delay: "0s"
+-                                       animation-iteration-count: "infinite"
+-                                       animation-direction: "normal"
+-                                       animation-fill-mode: "none"
+-                                       animation-play-state: "running"
+-                                       animation-name: "ping"
+-                                       animation-timeline: "auto"
+-                                       animation-range-start: "normal"
+-                                       animation-range-end: "normal"
+                                      }}
+                                    >
+                                    <div
+                                      className="absolute rounded-full bg-white"
+                                      style={{
++                                       width: 1.0513356282422013
+-                                       width: "1.75334px"
++                                       height: 1.3089749218923192
+-                                       height: "2.45544px"
++                                       left: "0.7262224157290609%"
+-                                       left: "75.8114%"
++                                       top: "16.235237212335385%"
+-                                       top: "35.2786%"
++                                       opacity: 0.3748293082385791
+-                                       opacity: "0.249573"
++                                       animation: "ping 4.570062025631947s infinite"
+-                                       animation-duration: "6.2925s"
+-                                       animation-timing-function: "ease"
+-                                       animation-delay: "0s"
+-                                       animation-iteration-count: "infinite"
+-                                       animation-direction: "normal"
+-                                       animation-fill-mode: "none"
+-                                       animation-play-state: "running"
+-                                       animation-name: "ping"
+-                                       animation-timeline: "auto"
+-                                       animation-range-start: "normal"
+-                                       animation-range-end: "normal"
+                                      }}
+                                    >
+                                    <div
+                                      className="absolute rounded-full bg-white"
+                                      style={{
++                                       width: 2.895683811521194
+-                                       width: "2.41785px"
++                                       height: 2.4792630042195367
+-                                       height: "2.59628px"
++                                       left: "43.82942913079355%"
+-                                       left: "38.3141%"
++                                       top: "97.27376465193811%"
+-                                       top: "12.2992%"
++                                       opacity: 0.20789562072791348
+-                                       opacity: "0.475571"
++                                       animation: "ping 3.0139151199073706s infinite"
+-                                       animation-duration: "6.35288s"
+-                                       animation-timing-function: "ease"
+-                                       animation-delay: "0s"
+-                                       animation-iteration-count: "infinite"
+-                                       animation-direction: "normal"
+-                                       animation-fill-mode: "none"
+-                                       animation-play-state: "running"
+-                                       animation-name: "ping"
+-                                       animation-timeline: "auto"
+-                                       animation-range-start: "normal"
+-                                       animation-range-end: "normal"
+                                      }}
+                                    >
+                                    <div
+                                      className="absolute rounded-full bg-white"
+                                      style={{
++                                       width: 1.3035247394567302
+-                                       width: "2.91907px"
++                                       height: 2.360217656055291
+-                                       height: "1.47782px"
++                                       left: "64.84526794617236%"
+-                                       left: "46.1859%"
++                                       top: "28.855066687698372%"
+-                                       top: "69.6838%"
++                                       opacity: 0.3341702943663326
+-                                       opacity: "0.452895"
++                                       animation: "ping 5.218851848498389s infinite"
+-                                       animation-duration: "4.81077s"
+-                                       animation-timing-function: "ease"
+-                                       animation-delay: "0s"
+-                                       animation-iteration-count: "infinite"
+-                                       animation-direction: "normal"
+-                                       animation-fill-mode: "none"
+-                                       animation-play-state: "running"
+-                                       animation-name: "ping"
+-                                       animation-timeline: "auto"
+-                                       animation-range-start: "normal"
+-                                       animation-range-end: "normal"
+                                      }}
+                                    >
+                                    <div
+                                      className="absolute rounded-full bg-white"
+                                      style={{
++                                       width: 0.6650353964754837
+-                                       width: "2.66125px"
++                                       height: 2.9112254100205956
+-                                       height: "2.9591px"
++                                       left: "75.60778791617886%"
+-                                       left: "46.3097%"
++                                       top: "28.588289141391954%"
+-                                       top: "32.1674%"
++                                       opacity: 0.10886931991321688
+-                                       opacity: "0.472311"
++                                       animation: "ping 5.168476720650446s infinite"
+-                                       animation-duration: "4.55753s"
+-                                       animation-timing-function: "ease"
+-                                       animation-delay: "0s"
+-                                       animation-iteration-count: "infinite"
+-                                       animation-direction: "normal"
+-                                       animation-fill-mode: "none"
+-                                       animation-play-state: "running"
+-                                       animation-name: "ping"
+-                                       animation-timeline: "auto"
+-                                       animation-range-start: "normal"
+-                                       animation-range-end: "normal"
+                                      }}
+                                    >
+                                    <div
+                                      className="absolute rounded-full bg-white"
+                                      style={{
++                                       width: 2.558441407750208
+-                                       width: "2.39162px"
++                                       height: 2.8695532709281855
+-                                       height: "1.63135px"
++                                       left: "52.84209741544477%"
+-                                       left: "83.987%"
++                                       top: "84.136435154811%"
+-                                       top: "13.0451%"
++                                       opacity: 0.5984256436915729
+-                                       opacity: "0.148429"
++                                       animation: "ping 3.349273732970781s infinite"
+-                                       animation-duration: "5.59798s"
+-                                       animation-timing-function: "ease"
+-                                       animation-delay: "0s"
+-                                       animation-iteration-count: "infinite"
+-                                       animation-direction: "normal"
+-                                       animation-fill-mode: "none"
+-                                       animation-play-state: "running"
+-                                       animation-name: "ping"
+-                                       animation-timeline: "auto"
+-                                       animation-range-start: "normal"
+-                                       animation-range-end: "normal"
+                                      }}
+                                    >
+                                    <div
+                                      className="absolute rounded-full bg-white"
+                                      style={{
++                                       width: 1.4826906608857173
+-                                       width: "1.0088px"
++                                       height: 1.7581068858927407
+-                                       height: "0.340331px"
++                                       left: "72.46662834720613%"
+-                                       left: "20.5295%"
++                                       top: "30.71271054753275%"
+-                                       top: "59.1727%"
++                                       opacity: 0.5239139696150324
+-                                       opacity: "0.40509"
++                                       animation: "ping 4.114332488162475s infinite"
+-                                       animation-duration: "4.25034s"
+-                                       animation-timing-function: "ease"
+-                                       animation-delay: "0s"
+-                                       animation-iteration-count: "infinite"
+-                                       animation-direction: "normal"
+-                                       animation-fill-mode: "none"
+-                                       animation-play-state: "running"
+-                                       animation-name: "ping"
+-                                       animation-timeline: "auto"
+-                                       animation-range-start: "normal"
+-                                       animation-range-end: "normal"
+                                      }}
+                                    >
+                                    <div
+                                      className="absolute rounded-full bg-white"
+                                      style={{
++                                       width: 0.046473881335351463
+-                                       width: "0.576713px"
++                                       height: 2.4505809464052497
+-                                       height: "2.79815px"
++                                       left: "30.35052406841411%"
+-                                       left: "11.4456%"
++                                       top: "2.2102664700442753%"
+-                                       top: "49.1049%"
++                                       opacity: 0.486247459308243
+-                                       opacity: "0.545639"
++                                       animation: "ping 4.750090314300064s infinite"
+-                                       animation-duration: "6.23756s"
+-                                       animation-timing-function: "ease"
+-                                       animation-delay: "0s"
+-                                       animation-iteration-count: "infinite"
+-                                       animation-direction: "normal"
+-                                       animation-fill-mode: "none"
+-                                       animation-play-state: "running"
+-                                       animation-name: "ping"
+-                                       animation-timeline: "auto"
+-                                       animation-range-start: "normal"
+-                                       animation-range-end: "normal"
+                                      }}
+                                    >
+                                    <div
+                                      className="absolute rounded-full bg-white"
+                                      style={{
++                                       width: 1.7783403004132512
+-                                       width: "1.80204px"
++                                       height: 1.3382334876184356
+-                                       height: "0.78288px"
++                                       left: "26.594465337090877%"
+-                                       left: "35.0108%"
++                                       top: "36.1635855032584%"
+-                                       top: "84.2635%"
++                                       opacity: 0.17415771240546848
+-                                       opacity: "0.304533"
++                                       animation: "ping 5.399923677035867s infinite"
+-                                       animation-duration: "3.22111s"
+-                                       animation-timing-function: "ease"
+-                                       animation-delay: "0s"
+-                                       animation-iteration-count: "infinite"
+-                                       animation-direction: "normal"
+-                                       animation-fill-mode: "none"
+-                                       animation-play-state: "running"
+-                                       animation-name: "ping"
+-                                       animation-timeline: "auto"
+-                                       animation-range-start: "normal"
+-                                       animation-range-end: "normal"
+                                      }}
+                                    >
+                                    <div
+                                      className="absolute rounded-full bg-white"
+                                      style={{
++                                       width: 2.447337800728037
+-                                       width: "2.53003px"
++                                       height: 1.6056011380764368
+-                                       height: "0.865943px"
++                                       left: "96.18177124977471%"
+-                                       left: "49.4629%"
++                                       top: "43.242490221640615%"
+-                                       top: "93.1041%"
++                                       opacity: 0.47827013964551834
+-                                       opacity: "0.149576"
++                                       animation: "ping 6.909066637678887s infinite"
+-                                       animation-duration: "7.33415s"
+-                                       animation-timing-function: "ease"
+-                                       animation-delay: "0s"
+-                                       animation-iteration-count: "infinite"
+-                                       animation-direction: "normal"
+-                                       animation-fill-mode: "none"
+-                                       animation-play-state: "running"
+-                                       animation-name: "ping"
+-                                       animation-timeline: "auto"
+-                                       animation-range-start: "normal"
+-                                       animation-range-end: "normal"
+                                      }}
+                                    >
+                                    <div
+                                      className="absolute rounded-full bg-white"
+                                      style={{
++                                       width: 1.0506099346946138
+-                                       width: "1.26997px"
++                                       height: 2.9596490388892773
+-                                       height: "2.63839px"
++                                       left: "35.907688595998344%"
+-                                       left: "1.88939%"
++                                       top: "95.25247159952508%"
+-                                       top: "20.9166%"
++                                       opacity: 0.10124159262319696
+-                                       opacity: "0.288217"
++                                       animation: "ping 7.007520229359335s infinite"
+-                                       animation-duration: "7.76865s"
+-                                       animation-timing-function: "ease"
+-                                       animation-delay: "0s"
+-                                       animation-iteration-count: "infinite"
+-                                       animation-direction: "normal"
+-                                       animation-fill-mode: "none"
+-                                       animation-play-state: "running"
+-                                       animation-name: "ping"
+-                                       animation-timeline: "auto"
+-                                       animation-range-start: "normal"
+-                                       animation-range-end: "normal"
+                                      }}
+                                    >
+                                    <div
+                                      className="absolute rounded-full bg-white"
+                                      style={{
++                                       width: 0.7605812995662863
+-                                       width: "1.26744px"
++                                       height: 1.4168533042284666
+-                                       height: "0.538179px"
++                                       left: "56.117507543345226%"
+-                                       left: "8.39292%"
++                                       top: "35.97893515660447%"
+-                                       top: "67.0674%"
++                                       opacity: 0.108596019809484
+-                                       opacity: "0.33552"
++                                       animation: "ping 5.352079190615725s infinite"
+-                                       animation-duration: "4.89601s"
+-                                       animation-timing-function: "ease"
+-                                       animation-delay: "0s"
+-                                       animation-iteration-count: "infinite"
+-                                       animation-direction: "normal"
+-                                       animation-fill-mode: "none"
+-                                       animation-play-state: "running"
+-                                       animation-name: "ping"
+-                                       animation-timeline: "auto"
+-                                       animation-range-start: "normal"
+-                                       animation-range-end: "normal"
+                                      }}
+                                    >
+                                    <div
+                                      className="absolute rounded-full bg-white"
+                                      style={{
++                                       width: 2.7867942371653367
+-                                       width: "1.3676px"
++                                       height: 0.5849086932865678
+-                                       height: "1.10139px"
++                                       left: "12.48456965453344%"
+-                                       left: "81.2658%"
++                                       top: "59.96264612278651%"
+-                                       top: "7.57937%"
++                                       opacity: 0.34165821396934226
+-                                       opacity: "0.343716"
++                                       animation: "ping 5.59877585501008s infinite"
+-                                       animation-duration: "4.48114s"
+-                                       animation-timing-function: "ease"
+-                                       animation-delay: "0s"
+-                                       animation-iteration-count: "infinite"
+-                                       animation-direction: "normal"
+-                                       animation-fill-mode: "none"
+-                                       animation-play-state: "running"
+-                                       animation-name: "ping"
+-                                       animation-timeline: "auto"
+-                                       animation-range-start: "normal"
+-                                       animation-range-end: "normal"
+                                      }}
+                                    >
+                                    <div
+                                      className="absolute rounded-full bg-white"
+                                      style={{
++                                       width: 2.259503286709249
+-                                       width: "1.35487px"
++                                       height: 2.8365347439359363
+-                                       height: "2.22835px"
++                                       left: "19.780218724247078%"
+-                                       left: "40.9814%"
++                                       top: "82.43286070955557%"
+-                                       top: "98.8753%"
++                                       opacity: 0.3283718668559923
+-                                       opacity: "0.442012"
++                                       animation: "ping 6.388749367065115s infinite"
+-                                       animation-duration: "5.03666s"
+-                                       animation-timing-function: "ease"
+-                                       animation-delay: "0s"
+-                                       animation-iteration-count: "infinite"
+-                                       animation-direction: "normal"
+-                                       animation-fill-mode: "none"
+-                                       animation-play-state: "running"
+-                                       animation-name: "ping"
+-                                       animation-timeline: "auto"
+-                                       animation-range-start: "normal"
+-                                       animation-range-end: "normal"
+                                      }}
+                                    >
+                                    <div
+                                      className="absolute rounded-full bg-white"
+                                      style={{
++                                       width: 0.10845450729436545
+-                                       width: "0.57086px"
++                                       height: 1.5407083441210214
+-                                       height: "0.0969233px"
++                                       left: "68.9663265711848%"
+-                                       left: "66.7634%"
++                                       top: "97.6388074871011%"
+-                                       top: "18.148%"
++                                       opacity: 0.29003986751134714
+-                                       opacity: "0.101636"
++                                       animation: "ping 4.606239626022585s infinite"
+-                                       animation-duration: "6.22374s"
+-                                       animation-timing-function: "ease"
+-                                       animation-delay: "0s"
+-                                       animation-iteration-count: "infinite"
+-                                       animation-direction: "normal"
+-                                       animation-fill-mode: "none"
+-                                       animation-play-state: "running"
+-                                       animation-name: "ping"
+-                                       animation-timeline: "auto"
+-                                       animation-range-start: "normal"
+-                                       animation-range-end: "normal"
+                                      }}
+                                    >
+                                    <div
+                                      className="absolute rounded-full bg-white"
+                                      style={{
++                                       width: 1.250908068638526
+-                                       width: "2.93263px"
++                                       height: 2.6565525377809283
+-                                       height: "0.544345px"
++                                       left: "59.76531659529509%"
+-                                       left: "3.81934%"
++                                       top: "44.37886796401078%"
+-                                       top: "45.6311%"
++                                       opacity: 0.1963541436418381
+-                                       opacity: "0.550032"
++                                       animation: "ping 7.054604209661087s infinite"
+-                                       animation-duration: "3.03507s"
+-                                       animation-timing-function: "ease"
+-                                       animation-delay: "0s"
+-                                       animation-iteration-count: "infinite"
+-                                       animation-direction: "normal"
+-                                       animation-fill-mode: "none"
+-                                       animation-play-state: "running"
+-                                       animation-name: "ping"
+-                                       animation-timeline: "auto"
+-                                       animation-range-start: "normal"
+-                                       animation-range-end: "normal"
+                                      }}
+                                    >
+                                    <div
+                                      className="absolute rounded-full bg-white"
+                                      style={{
++                                       width: 1.3479468824362446
+-                                       width: "2.90871px"
++                                       height: 0.36275468285671675
+-                                       height: "1.86642px"
++                                       left: "17.7025138585457%"
+-                                       left: "79.2114%"
++                                       top: "65.66739872773861%"
+-                                       top: "25.6028%"
++                                       opacity: 0.40523330659617773
+-                                       opacity: "0.284173"
++                                       animation: "ping 4.844669465875547s infinite"
+-                                       animation-duration: "4.61439s"
+-                                       animation-timing-function: "ease"
+-                                       animation-delay: "0s"
+-                                       animation-iteration-count: "infinite"
+-                                       animation-direction: "normal"
+-                                       animation-fill-mode: "none"
+-                                       animation-play-state: "running"
+-                                       animation-name: "ping"
+-                                       animation-timeline: "auto"
+-                                       animation-range-start: "normal"
+-                                       animation-range-end: "normal"
+                                      }}
+                                    >
+                                    <div
+                                      className="absolute rounded-full bg-white"
+                                      style={{
++                                       width: 1.7419076075203244
+-                                       width: "2.60924px"
++                                       height: 1.1152870631483058
+-                                       height: "1.09808px"
++                                       left: "76.14041911073275%"
+-                                       left: "16.8953%"
++                                       top: "60.44297586132185%"
+-                                       top: "3.54368%"
++                                       opacity: 0.4803655455204343
+-                                       opacity: "0.132204"
++                                       animation: "ping 7.756590547980169s infinite"
+-                                       animation-duration: "6.17102s"
+-                                       animation-timing-function: "ease"
+-                                       animation-delay: "0s"
+-                                       animation-iteration-count: "infinite"
+-                                       animation-direction: "normal"
+-                                       animation-fill-mode: "none"
+-                                       animation-play-state: "running"
+-                                       animation-name: "ping"
+-                                       animation-timeline: "auto"
+-                                       animation-range-start: "normal"
+-                                       animation-range-end: "normal"
+                                      }}
+                                    >
+                                    <div
+                                      className="absolute rounded-full bg-white"
+                                      style={{
++                                       width: 0.13872108669014904
+-                                       width: "2.20972px"
++                                       height: 0.29786825050325516
+-                                       height: "2.77733px"
++                                       left: "41.908522005812934%"
+-                                       left: "20.4066%"
++                                       top: "1.1774025927200782%"
+-                                       top: "36.3142%"
++                                       opacity: 0.19077862399881915
+-                                       opacity: "0.153171"
++                                       animation: "ping 6.548989039249709s infinite"
+-                                       animation-duration: "3.00382s"
+-                                       animation-timing-function: "ease"
+-                                       animation-delay: "0s"
+-                                       animation-iteration-count: "infinite"
+-                                       animation-direction: "normal"
+-                                       animation-fill-mode: "none"
+-                                       animation-play-state: "running"
+-                                       animation-name: "ping"
+-                                       animation-timeline: "auto"
+-                                       animation-range-start: "normal"
+-                                       animation-range-end: "normal"
+                                      }}
+                                    >
+                                    <div
+                                      className="absolute rounded-full bg-white"
+                                      style={{
++                                       width: 0.3031213059834601
+-                                       width: "0.579958px"
++                                       height: 2.1774382527506386
+-                                       height: "0.202417px"
++                                       left: "3.197253857466298%"
+-                                       left: "56.9173%"
++                                       top: "10.686268798059118%"
+-                                       top: "39.958%"
++                                       opacity: 0.17527578491184673
+-                                       opacity: "0.542819"
++                                       animation: "ping 7.133282467816761s infinite"
+-                                       animation-duration: "7.04789s"
+-                                       animation-timing-function: "ease"
+-                                       animation-delay: "0s"
+-                                       animation-iteration-count: "infinite"
+-                                       animation-direction: "normal"
+-                                       animation-fill-mode: "none"
+-                                       animation-play-state: "running"
+-                                       animation-name: "ping"
+-                                       animation-timeline: "auto"
+-                                       animation-range-start: "normal"
+-                                       animation-range-end: "normal"
+                                      }}
+                                    >
+                                    <div
+                                      className="absolute rounded-full bg-white"
+                                      style={{
++                                       width: 1.627661205857295
+-                                       width: "1.59468px"
++                                       height: 1.3078785194999845
+-                                       height: "1.19177px"
++                                       left: "54.88495341476496%"
+-                                       left: "22.791%"
++                                       top: "42.505010222219674%"
+-                                       top: "29.5776%"
++                                       opacity: 0.18824967153447728
+-                                       opacity: "0.176868"
++                                       animation: "ping 4.541216109125736s infinite"
+-                                       animation-duration: "4.4172s"
+-                                       animation-timing-function: "ease"
+-                                       animation-delay: "0s"
+-                                       animation-iteration-count: "infinite"
+-                                       animation-direction: "normal"
+-                                       animation-fill-mode: "none"
+-                                       animation-play-state: "running"
+-                                       animation-name: "ping"
+-                                       animation-timeline: "auto"
+-                                       animation-range-start: "normal"
+-                                       animation-range-end: "normal"
+                                      }}
+                                    >
+                                    <div
+                                      className="absolute rounded-full bg-white"
+                                      style={{
++                                       width: 1.465950692616659
+-                                       width: "0.442317px"
++                                       height: 2.7046253876406388
+-                                       height: "1.15223px"
++                                       left: "25.786503744601998%"
+-                                       left: "68.2533%"
++                                       top: "75.00505609411964%"
+-                                       top: "87.3952%"
++                                       opacity: 0.21615721962786785
+-                                       opacity: "0.285287"
++                                       animation: "ping 4.513930994387715s infinite"
+-                                       animation-duration: "6.21075s"
+-                                       animation-timing-function: "ease"
+-                                       animation-delay: "0s"
+-                                       animation-iteration-count: "infinite"
+-                                       animation-direction: "normal"
+-                                       animation-fill-mode: "none"
+-                                       animation-play-state: "running"
+-                                       animation-name: "ping"
+-                                       animation-timeline: "auto"
+-                                       animation-range-start: "normal"
+-                                       animation-range-end: "normal"
+                                      }}
+                                    >
+                                    <div
+                                      className="absolute rounded-full bg-white"
+                                      style={{
++                                       width: 0.004449240754404116
+-                                       width: "1.5759px"
++                                       height: 0.7556220716071277
+-                                       height: "1.1969px"
++                                       left: "5.743547597144849%"
+-                                       left: "79.7535%"
++                                       top: "17.144055895580134%"
+-                                       top: "83.2115%"
++                                       opacity: 0.49795718753299123
+-                                       opacity: "0.29915"
++                                       animation: "ping 5.058563114766075s infinite"
+-                                       animation-duration: "6.62581s"
+-                                       animation-timing-function: "ease"
+-                                       animation-delay: "0s"
+-                                       animation-iteration-count: "infinite"
+-                                       animation-direction: "normal"
+-                                       animation-fill-mode: "none"
+-                                       animation-play-state: "running"
+-                                       animation-name: "ping"
+-                                       animation-timeline: "auto"
+-                                       animation-range-start: "normal"
+-                                       animation-range-end: "normal"
+                                      }}
+                                    >
+                                    <div
+                                      className="absolute rounded-full bg-white"
+                                      style={{
++                                       width: 1.0124572698241803
+-                                       width: "2.00161px"
++                                       height: 0.6564467469992139
+-                                       height: "0.533593px"
++                                       left: "9.488716409651587%"
+-                                       left: "94.3932%"
++                                       top: "53.475055488684966%"
+-                                       top: "68.7619%"
++                                       opacity: 0.39084835614866464
+-                                       opacity: "0.488241"
++                                       animation: "ping 4.484711794613607s infinite"
+-                                       animation-duration: "7.14928s"
+-                                       animation-timing-function: "ease"
+-                                       animation-delay: "0s"
+-                                       animation-iteration-count: "infinite"
+-                                       animation-direction: "normal"
+-                                       animation-fill-mode: "none"
+-                                       animation-play-state: "running"
+-                                       animation-name: "ping"
+-                                       animation-timeline: "auto"
+-                                       animation-range-start: "normal"
+-                                       animation-range-end: "normal"
+                                      }}
+                                    >
+                                    <div
+                                      className="absolute rounded-full bg-white"
+                                      style={{
++                                       width: 2.01764698722854
+-                                       width: "0.184947px"
++                                       height: 0.8468399377647396
+-                                       height: "1.4188px"
++                                       left: "22.735951741046414%"
+-                                       left: "52.1479%"
++                                       top: "51.98701111557876%"
+-                                       top: "67.1361%"
++                                       opacity: 0.312250046935569
+-                                       opacity: "0.413345"
++                                       animation: "ping 7.875230840487452s infinite"
+-                                       animation-duration: "5.90736s"
+-                                       animation-timing-function: "ease"
+-                                       animation-delay: "0s"
+-                                       animation-iteration-count: "infinite"
+-                                       animation-direction: "normal"
+-                                       animation-fill-mode: "none"
+-                                       animation-play-state: "running"
+-                                       animation-name: "ping"
+-                                       animation-timeline: "auto"
+-                                       animation-range-start: "normal"
+-                                       animation-range-end: "normal"
+                                      }}
+                                    >
+                                    <div
+                                      className="absolute rounded-full bg-white"
+                                      style={{
++                                       width: 1.853703255893154
+-                                       width: "2.49204px"
++                                       height: 0.505698051609064
+-                                       height: "0.141809px"
++                                       left: "0.24950759334869677%"
+-                                       left: "96.9829%"
++                                       top: "24.362416138617082%"
+-                                       top: "32.9447%"
++                                       opacity: 0.5080642416509825
+-                                       opacity: "0.246332"
++                                       animation: "ping 3.4885712392519856s infinite"
+-                                       animation-duration: "7.69613s"
+-                                       animation-timing-function: "ease"
+-                                       animation-delay: "0s"
+-                                       animation-iteration-count: "infinite"
+-                                       animation-direction: "normal"
+-                                       animation-fill-mode: "none"
+-                                       animation-play-state: "running"
+-                                       animation-name: "ping"
+-                                       animation-timeline: "auto"
+-                                       animation-range-start: "normal"
+-                                       animation-range-end: "normal"
+                                      }}
+                                    >
+                                    <div
+                                      className="absolute rounded-full bg-white"
+                                      style={{
++                                       width: 1.596397965906092
+-                                       width: "2.49394px"
++                                       height: 0.222181783620523
+-                                       height: "2.85285px"
++                                       left: "68.14997029626865%"
+-                                       left: "30.4548%"
++                                       top: "73.0128891606858%"
+-                                       top: "46.6196%"
++                                       opacity: 0.17947308657249797
+-                                       opacity: "0.292031"
++                                       animation: "ping 7.940430780588156s infinite"
+-                                       animation-duration: "3.88993s"
+-                                       animation-timing-function: "ease"
+-                                       animation-delay: "0s"
+-                                       animation-iteration-count: "infinite"
+-                                       animation-direction: "normal"
+-                                       animation-fill-mode: "none"
+-                                       animation-play-state: "running"
+-                                       animation-name: "ping"
+-                                       animation-timeline: "auto"
+-                                       animation-range-start: "normal"
+-                                       animation-range-end: "normal"
+                                      }}
+                                    >
+                                    <div
+                                      className="absolute rounded-full bg-white"
+                                      style={{
++                                       width: 0.7360173223355938
+-                                       width: "2.31988px"
++                                       height: 0.8030977218411979
+-                                       height: "2.0742px"
++                                       left: "22.085354718650606%"
+-                                       left: "36.5298%"
++                                       top: "40.701895797882806%"
+-                                       top: "82.3294%"
++                                       opacity: 0.3795074213234706
+-                                       opacity: "0.180915"
++                                       animation: "ping 3.056008854904137s infinite"
+-                                       animation-duration: "4.2466s"
+-                                       animation-timing-function: "ease"
+-                                       animation-delay: "0s"
+-                                       animation-iteration-count: "infinite"
+-                                       animation-direction: "normal"
+-                                       animation-fill-mode: "none"
+-                                       animation-play-state: "running"
+-                                       animation-name: "ping"
+-                                       animation-timeline: "auto"
+-                                       animation-range-start: "normal"
+-                                       animation-range-end: "normal"
+                                      }}
+                                    >
+                                    <div
+                                      className="absolute rounded-full bg-white"
+                                      style={{
++                                       width: 2.0768432866587734
+-                                       width: "1.99334px"
++                                       height: 2.2470892900508392
+-                                       height: "0.361435px"
++                                       left: "33.6882736433416%"
+-                                       left: "8.3628%"
++                                       top: "3.6176734492178064%"
+-                                       top: "37.1642%"
++                                       opacity: 0.31998562032679645
+-                                       opacity: "0.461217"
++                                       animation: "ping 7.243595855925762s infinite"
+-                                       animation-duration: "3.34272s"
+-                                       animation-timing-function: "ease"
+-                                       animation-delay: "0s"
+-                                       animation-iteration-count: "infinite"
+-                                       animation-direction: "normal"
+-                                       animation-fill-mode: "none"
+-                                       animation-play-state: "running"
+-                                       animation-name: "ping"
+-                                       animation-timeline: "auto"
+-                                       animation-range-start: "normal"
+-                                       animation-range-end: "normal"
+                                      }}
+                                    >
+                                    <div
+                                      className="absolute rounded-full bg-white"
+                                      style={{
++                                       width: 0.5792445947271395
+-                                       width: "0.81444px"
++                                       height: 1.2933981711287303
+-                                       height: "0.664793px"
++                                       left: "35.105143665221284%"
+-                                       left: "32.8308%"
++                                       top: "69.73853432426596%"
+-                                       top: "57.5406%"
++                                       opacity: 0.5815741549325028
+-                                       opacity: "0.352329"
++                                       animation: "ping 4.784253472709192s infinite"
+-                                       animation-duration: "5.95687s"
+-                                       animation-timing-function: "ease"
+-                                       animation-delay: "0s"
+-                                       animation-iteration-count: "infinite"
+-                                       animation-direction: "normal"
+-                                       animation-fill-mode: "none"
+-                                       animation-play-state: "running"
+-                                       animation-name: "ping"
+-                                       animation-timeline: "auto"
+-                                       animation-range-start: "normal"
+-                                       animation-range-end: "normal"
+                                      }}
+                                    >
+                                    <div
+                                      className="absolute rounded-full bg-white"
+                                      style={{
++                                       width: 0.32429195407693445
+-                                       width: "0.013808px"
++                                       height: 1.4759054448814721
+-                                       height: "0.742044px"
++                                       left: "95.3531793474023%"
+-                                       left: "42.68%"
++                                       top: "16.97810156319659%"
+-                                       top: "86.8197%"
++                                       opacity: 0.2462130650182028
+-                                       opacity: "0.243087"
++                                       animation: "ping 4.332980610151502s infinite"
+-                                       animation-duration: "7.7993s"
+-                                       animation-timing-function: "ease"
+-                                       animation-delay: "0s"
+-                                       animation-iteration-count: "infinite"
+-                                       animation-direction: "normal"
+-                                       animation-fill-mode: "none"
+-                                       animation-play-state: "running"
+-                                       animation-name: "ping"
+-                                       animation-timeline: "auto"
+-                                       animation-range-start: "normal"
+-                                       animation-range-end: "normal"
+                                      }}
+                                    >
+                                    <div
+                                      className="absolute rounded-full bg-white"
+                                      style={{
++                                       width: 1.5214117058470573
+-                                       width: "1.1345px"
++                                       height: 1.1807977806217007
+-                                       height: "0.283151px"
++                                       left: "60.747489724113365%"
+-                                       left: "70.0656%"
++                                       top: "33.647240633964394%"
+-                                       top: "38.1409%"
++                                       opacity: 0.2665805338774604
+-                                       opacity: "0.248882"
++                                       animation: "ping 3.370450661825589s infinite"
+-                                       animation-duration: "6.41329s"
+-                                       animation-timing-function: "ease"
+-                                       animation-delay: "0s"
+-                                       animation-iteration-count: "infinite"
+-                                       animation-direction: "normal"
+-                                       animation-fill-mode: "none"
+-                                       animation-play-state: "running"
+-                                       animation-name: "ping"
+-                                       animation-timeline: "auto"
+-                                       animation-range-start: "normal"
+-                                       animation-range-end: "normal"
+                                      }}
+                                    >
+                                    <div
+                                      className="absolute rounded-full bg-white"
+                                      style={{
++                                       width: 2.5745083457587103
+-                                       width: "2.35983px"
++                                       height: 0.686299165952038
+-                                       height: "0.362452px"
++                                       left: "59.4856173598391%"
+-                                       left: "74.8892%"
++                                       top: "22.32017315475404%"
+-                                       top: "29.5217%"
++                                       opacity: 0.23119208028344782
+-                                       opacity: "0.568158"
++                                       animation: "ping 4.783907826335838s infinite"
+-                                       animation-duration: "3.5496s"
+-                                       animation-timing-function: "ease"
+-                                       animation-delay: "0s"
+-                                       animation-iteration-count: "infinite"
+-                                       animation-direction: "normal"
+-                                       animation-fill-mode: "none"
+-                                       animation-play-state: "running"
+-                                       animation-name: "ping"
+-                                       animation-timeline: "auto"
+-                                       animation-range-start: "normal"
+-                                       animation-range-end: "normal"
+                                      }}
+                                    >
+                                    <div
+                                      className="absolute rounded-full bg-white"
+                                      style={{
++                                       width: 1.2235575694629923
+-                                       width: "1.07707px"
++                                       height: 2.121990468422893
+-                                       height: "0.411449px"
++                                       left: "36.32804676061644%"
+-                                       left: "13.9831%"
++                                       top: "68.98930302402529%"
+-                                       top: "11.8617%"
++                                       opacity: 0.29926459029149544
+-                                       opacity: "0.460586"
++                                       animation: "ping 5.524034354851143s infinite"
+-                                       animation-duration: "6.36373s"
+-                                       animation-timing-function: "ease"
+-                                       animation-delay: "0s"
+-                                       animation-iteration-count: "infinite"
+-                                       animation-direction: "normal"
+-                                       animation-fill-mode: "none"
+-                                       animation-play-state: "running"
+-                                       animation-name: "ping"
+-                                       animation-timeline: "auto"
+-                                       animation-range-start: "normal"
+-                                       animation-range-end: "normal"
+                                      }}
+                                    >
+                                    <div
+                                      className="absolute rounded-full bg-white"
+                                      style={{
++                                       width: 0.519077871084592
+-                                       width: "2.45425px"
++                                       height: 2.3850981735529335
+-                                       height: "0.929656px"
++                                       left: "57.47686932599413%"
+-                                       left: "33.257%"
++                                       top: "32.649943085684875%"
+-                                       top: "95.4008%"
++                                       opacity: 0.3471463516927563
+-                                       opacity: "0.481836"
++                                       animation: "ping 7.921614008560733s infinite"
+-                                       animation-duration: "3.38528s"
+-                                       animation-timing-function: "ease"
+-                                       animation-delay: "0s"
+-                                       animation-iteration-count: "infinite"
+-                                       animation-direction: "normal"
+-                                       animation-fill-mode: "none"
+-                                       animation-play-state: "running"
+-                                       animation-name: "ping"
+-                                       animation-timeline: "auto"
+-                                       animation-range-start: "normal"
+-                                       animation-range-end: "normal"
+                                      }}
+                                    >
+                                    <div
+                                      className="absolute rounded-full bg-white"
+                                      style={{
++                                       width: 1.1774043082724404
+-                                       width: "0.419074px"
++                                       height: 0.08777353678106381
+-                                       height: "1.77114px"
++                                       left: "91.11013146013597%"
+-                                       left: "2.88089%"
++                                       top: "71.48684250320112%"
+-                                       top: "36.9965%"
++                                       opacity: 0.4918356139011584
+-                                       opacity: "0.191371"
++                                       animation: "ping 6.551156139704206s infinite"
+-                                       animation-duration: "7.68328s"
+-                                       animation-timing-function: "ease"
+-                                       animation-delay: "0s"
+-                                       animation-iteration-count: "infinite"
+-                                       animation-direction: "normal"
+-                                       animation-fill-mode: "none"
+-                                       animation-play-state: "running"
+-                                       animation-name: "ping"
+-                                       animation-timeline: "auto"
+-                                       animation-range-start: "normal"
+-                                       animation-range-end: "normal"
+                                      }}
+                                    >
+                                    <div
+                                      className="absolute rounded-full bg-white"
+                                      style={{
++                                       width: 2.1711583603886284
+-                                       width: "2.86178px"
++                                       height: 1.5925349545275902
+-                                       height: "1.99006px"
++                                       left: "36.47516447825478%"
+-                                       left: "13.705%"
++                                       top: "5.678889664889708%"
+-                                       top: "46.8945%"
++                                       opacity: 0.13588274813196258
+-                                       opacity: "0.173428"
++                                       animation: "ping 4.104140227104578s infinite"
+-                                       animation-duration: "6.66989s"
+-                                       animation-timing-function: "ease"
+-                                       animation-delay: "0s"
+-                                       animation-iteration-count: "infinite"
+-                                       animation-direction: "normal"
+-                                       animation-fill-mode: "none"
+-                                       animation-play-state: "running"
+-                                       animation-name: "ping"
+-                                       animation-timeline: "auto"
+-                                       animation-range-start: "normal"
+-                                       animation-range-end: "normal"
+                                      }}
+                                    >
+                                    <div
+                                      className="absolute rounded-full bg-white"
+                                      style={{
++                                       width: 2.804495853532544
+-                                       width: "1.11119px"
++                                       height: 0.7605523290711741
+-                                       height: "1.81699px"
++                                       left: "79.81979266067594%"
+-                                       left: "29.8175%"
++                                       top: "98.40167241494927%"
+-                                       top: "8.06489%"
++                                       opacity: 0.34404107281733665
+-                                       opacity: "0.512068"
++                                       animation: "ping 4.7340840963820545s infinite"
+-                                       animation-duration: "5.29344s"
+-                                       animation-timing-function: "ease"
+-                                       animation-delay: "0s"
+-                                       animation-iteration-count: "infinite"
+-                                       animation-direction: "normal"
+-                                       animation-fill-mode: "none"
+-                                       animation-play-state: "running"
+-                                       animation-name: "ping"
+-                                       animation-timeline: "auto"
+-                                       animation-range-start: "normal"
+-                                       animation-range-end: "normal"
+                                      }}
+                                    >
+                                    <div
+                                      className="absolute rounded-full bg-white"
+                                      style={{
++                                       width: 0.602386363890541
+-                                       width: "0.85679px"
++                                       height: 2.4252991529145684
+-                                       height: "2.27746px"
++                                       left: "85.89811622366081%"
+-                                       left: "3.80796%"
++                                       top: "1.6185921056295793%"
+-                                       top: "3.62812%"
++                                       opacity: 0.42343128378640316
+-                                       opacity: "0.48289"
++                                       animation: "ping 7.642029637692237s infinite"
+-                                       animation-duration: "7.65611s"
+-                                       animation-timing-function: "ease"
+-                                       animation-delay: "0s"
+-                                       animation-iteration-count: "infinite"
+-                                       animation-direction: "normal"
+-                                       animation-fill-mode: "none"
+-                                       animation-play-state: "running"
+-                                       animation-name: "ping"
+-                                       animation-timeline: "auto"
+-                                       animation-range-start: "normal"
+-                                       animation-range-end: "normal"
+                                      }}
+                                    >
+                                    <div
+                                      className="absolute rounded-full bg-white"
+                                      style={{
++                                       width: 0.892837280644121
+-                                       width: "0.618686px"
++                                       height: 0.2832635325176922
+-                                       height: "0.0598325px"
++                                       left: "81.5984127532947%"
+-                                       left: "14.1622%"
++                                       top: "45.85118010159992%"
+-                                       top: "60.9196%"
++                                       opacity: 0.48024694508491006
+-                                       opacity: "0.223278"
++                                       animation: "ping 6.134917731328041s infinite"
+-                                       animation-duration: "7.66316s"
+-                                       animation-timing-function: "ease"
+-                                       animation-delay: "0s"
+-                                       animation-iteration-count: "infinite"
+-                                       animation-direction: "normal"
+-                                       animation-fill-mode: "none"
+-                                       animation-play-state: "running"
+-                                       animation-name: "ping"
+-                                       animation-timeline: "auto"
+-                                       animation-range-start: "normal"
+-                                       animation-range-end: "normal"
+                                      }}
+                                    >
+                                    <div
+                                      className="absolute rounded-full bg-white"
+                                      style={{
++                                       width: 1.2110486507370726
+-                                       width: "1.09371px"
++                                       height: 0.11245528246458703
+-                                       height: "2.74627px"
++                                       left: "40.55416945758803%"
+-                                       left: "45.6888%"
++                                       top: "40.39545101993982%"
+-                                       top: "58.0738%"
++                                       opacity: 0.5614563518587933
+-                                       opacity: "0.182561"
++                                       animation: "ping 3.112110673478347s infinite"
+-                                       animation-duration: "7.34723s"
+-                                       animation-timing-function: "ease"
+-                                       animation-delay: "0s"
+-                                       animation-iteration-count: "infinite"
+-                                       animation-direction: "normal"
+-                                       animation-fill-mode: "none"
+-                                       animation-play-state: "running"
+-                                       animation-name: "ping"
+-                                       animation-timeline: "auto"
+-                                       animation-range-start: "normal"
+-                                       animation-range-end: "normal"
+                                      }}
+                                    >
+                                    <div
+                                      className="absolute rounded-full bg-white"
+                                      style={{
++                                       width: 0.49273786756193216
+-                                       width: "2.92222px"
++                                       height: 1.6098601950419535
+-                                       height: "1.60571px"
++                                       left: "98.46578185710109%"
+-                                       left: "90.034%"
++                                       top: "28.09136296994038%"
+-                                       top: "55.6055%"
++                                       opacity: 0.4708739610920989
+-                                       opacity: "0.573878"
++                                       animation: "ping 7.5038220643883715s infinite"
+-                                       animation-duration: "6.69766s"
+-                                       animation-timing-function: "ease"
+-                                       animation-delay: "0s"
+-                                       animation-iteration-count: "infinite"
+-                                       animation-direction: "normal"
+-                                       animation-fill-mode: "none"
+-                                       animation-play-state: "running"
+-                                       animation-name: "ping"
+-                                       animation-timeline: "auto"
+-                                       animation-range-start: "normal"
+-                                       animation-range-end: "normal"
+                                      }}
+                                    >
+                                    <div
+                                      className="absolute rounded-full bg-white"
+                                      style={{
++                                       width: 2.046648689634683
+-                                       width: "1.02838px"
++                                       height: 0.04227815433147719
+-                                       height: "2.91949px"
++                                       left: "32.65422613512483%"
+-                                       left: "77.9729%"
++                                       top: "91.15211709056837%"
+-                                       top: "28.064%"
++                                       opacity: 0.5516136463420207
+-                                       opacity: "0.253027"
++                                       animation: "ping 7.914289726328912s infinite"
+-                                       animation-duration: "3.15651s"
+-                                       animation-timing-function: "ease"
+-                                       animation-delay: "0s"
+-                                       animation-iteration-count: "infinite"
+-                                       animation-direction: "normal"
+-                                       animation-fill-mode: "none"
+-                                       animation-play-state: "running"
+-                                       animation-name: "ping"
+-                                       animation-timeline: "auto"
+-                                       animation-range-start: "normal"
+-                                       animation-range-end: "normal"
+                                      }}
+                                    >
+                                    <div
+                                      className="absolute rounded-full bg-white"
+                                      style={{
++                                       width: 1.2950515746485924
+-                                       width: "1.65835px"
++                                       height: 0.4107518567189513
+-                                       height: "1.69745px"
++                                       left: "7.741908861950996%"
+-                                       left: "72.7138%"
++                                       top: "28.347093231598876%"
+-                                       top: "76.2401%"
++                                       opacity: 0.4291482057487169
+-                                       opacity: "0.474566"
++                                       animation: "ping 6.593763243196534s infinite"
+-                                       animation-duration: "5.59433s"
+-                                       animation-timing-function: "ease"
+-                                       animation-delay: "0s"
+-                                       animation-iteration-count: "infinite"
+-                                       animation-direction: "normal"
+-                                       animation-fill-mode: "none"
+-                                       animation-play-state: "running"
+-                                       animation-name: "ping"
+-                                       animation-timeline: "auto"
+-                                       animation-range-start: "normal"
+-                                       animation-range-end: "normal"
+                                      }}
+                                    >
+                                    <div
+                                      className="absolute rounded-full bg-white"
+                                      style={{
++                                       width: 2.220397244211857
+-                                       width: "2.35675px"
++                                       height: 2.305619625544193
+-                                       height: "0.560775px"
++                                       left: "6.054032234930684%"
+-                                       left: "69.2101%"
++                                       top: "83.28442101101587%"
+-                                       top: "45.6327%"
++                                       opacity: 0.5758833752847141
+-                                       opacity: "0.486652"
++                                       animation: "ping 4.6960642682272695s infinite"
+-                                       animation-duration: "3.57722s"
+-                                       animation-timing-function: "ease"
+-                                       animation-delay: "0s"
+-                                       animation-iteration-count: "infinite"
+-                                       animation-direction: "normal"
+-                                       animation-fill-mode: "none"
+-                                       animation-play-state: "running"
+-                                       animation-name: "ping"
+-                                       animation-timeline: "auto"
+-                                       animation-range-start: "normal"
+-                                       animation-range-end: "normal"
+                                      }}
+                                    >
+                                    <div
+                                      className="absolute rounded-full bg-white"
+                                      style={{
++                                       width: 1.4193347462933628
+-                                       width: "2.74799px"
++                                       height: 2.8646224834076497
+-                                       height: "1.00311px"
++                                       left: "34.38677949323061%"
+-                                       left: "23.1367%"
++                                       top: "62.671861208867554%"
+-                                       top: "52.9926%"
++                                       opacity: 0.40712672577149067
+-                                       opacity: "0.56704"
++                                       animation: "ping 5.376618687151604s infinite"
+-                                       animation-duration: "5.32091s"
+-                                       animation-timing-function: "ease"
+-                                       animation-delay: "0s"
+-                                       animation-iteration-count: "infinite"
+-                                       animation-direction: "normal"
+-                                       animation-fill-mode: "none"
+-                                       animation-play-state: "running"
+-                                       animation-name: "ping"
+-                                       animation-timeline: "auto"
+-                                       animation-range-start: "normal"
+-                                       animation-range-end: "normal"
+                                      }}
+                                    >
+                                    <div
+                                      className="absolute rounded-full bg-white"
+                                      style={{
++                                       width: 2.6599212752057424
+-                                       width: "2.75438px"
++                                       height: 0.15097426488218024
+-                                       height: "0.671982px"
++                                       left: "22.353816728240872%"
+-                                       left: "25.1945%"
++                                       top: "73.00071220557909%"
+-                                       top: "18.0566%"
++                                       opacity: 0.14035410960423836
+-                                       opacity: "0.325699"
++                                       animation: "ping 5.0900905474764935s infinite"
+-                                       animation-duration: "4.98174s"
+-                                       animation-timing-function: "ease"
+-                                       animation-delay: "0s"
+-                                       animation-iteration-count: "infinite"
+-                                       animation-direction: "normal"
+-                                       animation-fill-mode: "none"
+-                                       animation-play-state: "running"
+-                                       animation-name: "ping"
+-                                       animation-timeline: "auto"
+-                                       animation-range-start: "normal"
+-                                       animation-range-end: "normal"
+                                      }}
+                                    >
+                                    <div
+                                      className="absolute rounded-full bg-white"
+                                      style={{
++                                       width: 0.17003440463278063
+-                                       width: "2.43582px"
++                                       height: 2.55840929857549
+-                                       height: "2.20134px"
++                                       left: "71.11528693910047%"
+-                                       left: "46.6734%"
++                                       top: "51.53561959493614%"
+-                                       top: "78.9888%"
++                                       opacity: 0.5589986155927551
+-                                       opacity: "0.443213"
++                                       animation: "ping 6.321432319908351s infinite"
+-                                       animation-duration: "7.83917s"
+-                                       animation-timing-function: "ease"
+-                                       animation-delay: "0s"
+-                                       animation-iteration-count: "infinite"
+-                                       animation-direction: "normal"
+-                                       animation-fill-mode: "none"
+-                                       animation-play-state: "running"
+-                                       animation-name: "ping"
+-                                       animation-timeline: "auto"
+-                                       animation-range-start: "normal"
+-                                       animation-range-end: "normal"
+                                      }}
+                                    >
+                                    <div
+                                      className="absolute rounded-full bg-white"
+                                      style={{
++                                       width: 2.5572195789389323
+-                                       width: "2.45738px"
++                                       height: 1.8647741320462994
+-                                       height: "0.807768px"
++                                       left: "69.29305705753578%"
+-                                       left: "71.3508%"
++                                       top: "54.66182705937739%"
+-                                       top: "53.2483%"
++                                       opacity: 0.4533192141065564
+-                                       opacity: "0.346038"
++                                       animation: "ping 5.837069275711529s infinite"
+-                                       animation-duration: "4.32214s"
+-                                       animation-timing-function: "ease"
+-                                       animation-delay: "0s"
+-                                       animation-iteration-count: "infinite"
+-                                       animation-direction: "normal"
+-                                       animation-fill-mode: "none"
+-                                       animation-play-state: "running"
+-                                       animation-name: "ping"
+-                                       animation-timeline: "auto"
+-                                       animation-range-start: "normal"
+-                                       animation-range-end: "normal"
+                                      }}
+                                    >
+                                    <div
+                                      className="absolute rounded-full bg-white"
+                                      style={{
++                                       width: 0.8742146937802951
+-                                       width: "2.45035px"
++                                       height: 2.769850995225816
+-                                       height: "0.39327px"
++                                       left: "79.48790452250576%"
+-                                       left: "92.7967%"
++                                       top: "40.191061433198314%"
+-                                       top: "13.0519%"
++                                       opacity: 0.46451297223983734
+-                                       opacity: "0.153239"
++                                       animation: "ping 4.861696193046452s infinite"
+-                                       animation-duration: "5.00227s"
+-                                       animation-timing-function: "ease"
+-                                       animation-delay: "0s"
+-                                       animation-iteration-count: "infinite"
+-                                       animation-direction: "normal"
+-                                       animation-fill-mode: "none"
+-                                       animation-play-state: "running"
+-                                       animation-name: "ping"
+-                                       animation-timeline: "auto"
+-                                       animation-range-start: "normal"
+-                                       animation-range-end: "normal"
+                                      }}
+                                    >
+                                  ...
+                  ...
+ 
+    at <unknown> (file:///Users/chaitanya/Desktop/Work/Portfolio site template/.next/dev/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:3439:25)
+    at runWithFiberInDEV (file:///Users/chaitanya/Desktop/Work/Portfolio site template/.next/dev/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:965:74)
+    at emitPendingHydrationWarnings (file:///Users/chaitanya/Desktop/Work/Portfolio site template/.next/dev/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:3438:13)
+    at completeWork (file:///Users/chaitanya/Desktop/Work/Portfolio site template/.next/dev/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:6885:102)
+    at runWithFiberInDEV (file:///Users/chaitanya/Desktop/Work/Portfolio site template/.next/dev/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:965:131)
+    at completeUnitOfWork (file:///Users/chaitanya/Desktop/Work/Portfolio site template/.next/dev/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:9622:23)
+    at performUnitOfWork (file:///Users/chaitanya/Desktop/Work/Portfolio site template/.next/dev/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:9557:28)
+    at workLoopConcurrentByScheduler (file:///Users/chaitanya/Desktop/Work/Portfolio site template/.next/dev/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:9551:58)
+    at renderRootConcurrent (file:///Users/chaitanya/Desktop/Work/Portfolio site template/.next/dev/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:9534:71)
+    at performWorkOnRoot (file:///Users/chaitanya/Desktop/Work/Portfolio site template/.next/dev/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:9061:150)
+    at performWorkOnRootViaSchedulerTask (file:///Users/chaitanya/Desktop/Work/Portfolio site template/.next/dev/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:10255:9)
+    at MessagePort.performWorkUntilDeadline (file:///Users/chaitanya/Desktop/Work/Portfolio site template/.next/dev/static/chunks/node_modules_next_dist_compiled_0rpq4pf._.js:2647:64) (file:///Users/chaitanya/Desktop/Work/Portfolio site template/.next/dev/static/chunks/node_modules_next_dist_compiled_react-dom_058-ah~._.js:3439:25)
+✓ Compiled in 58ms
+[?25h
